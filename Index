@@ -1,0 +1,3668 @@
+<!DOCTYPE html>
+<html lang="es" class="">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#291249">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEyNCIgZmlsbD0iIzI5MTI0OSIvPgogIDwhLS0gSGlsbyBibGFuY28gc3VwZXJpb3IgLS0+CiAgPHBhdGggZD0iTSA1MiAxMDEgUSAyNTYgMTEzIDQ2MCAxMDEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgoKICA8IS0tIEJhbmRlcmluZXMgZGUgcGFwZWwgcGljYWRvIGZlc3Rpdm8gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAsIDEwNSkiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRTYwMDdBIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyLCAxMDcpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iI0ZGQkEwOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNCwgMTA4KSI+CiAgICA8cGF0aCBkPSJNIDAgMCBMIDY0IDAgTCA2NCA2NCBMIDUzIDUzIEwgNDIgNjQgTCAzMiA1MiBMIDIyIDY0IEwgMTEgNTMgTCAwIDY0IFoiIGZpbGw9IiMwMEJBNjgiLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMjQiIHI9IjkuNSIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxNyw0NSAyNSw0NSAyMSwzNyIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzOSw0NSA0Nyw0NSA0MywzNyIgZmlsbD0iIzI5MTI0OSIvPgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTYsIDEwNykiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRkY2OTAwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY4LCAxMDUpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iIzAwQjREOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgoKICA8IS0tIFBpbiBkZSBVYmljYWNpw7NuIE5hcmFuamEgLS0+CiAgPHBhdGggZD0iTSAyNTYgMTk1IAogICAgICAgICAgIEMgMTk4IDE5NSwgMTUyIDI0MSwgMTUyIDI5OSAKICAgICAgICAgICBDIDE1MiAzNTUsIDIzMCA0MzIsIDI1NiA0NTUgCiAgICAgICAgICAgQyAyODIgNDMyLCAzNjAgMzU1LCAzNjAgMjk5IAogICAgICAgICAgIEMgMzYwIDI0MSwgMzE0IDE5NSwgMjU2IDE5NSBaIiAKICAgICAgICBmaWxsPSIjRkY2ODAwIi8+CgogIDwhLS0gTGV0cmEgRCBibGFuY2EgYm9sZCBwcm9wb3JjaW9uYWRhIC0tPgogIDxwYXRoIGQ9Ik0gMjA4IDI0NSAKICAgICAgICAgICBMIDI1NSAyNDUgCiAgICAgICAgICAgQyAyODcgMjQ1LCAzMTggMjY2LCAzMTggMzAwIAogICAgICAgICAgIEMgMzE4IDMzNCwgMjg3IDM1NSwgMjU1IDM1NSAKICAgICAgICAgICBMIDIwOCAzNTUgWiAKICAgICAgICAgICBNIDI0MCAyNzMgCiAgICAgICAgICAgTCAyNDAgMzI3IAogICAgICAgICAgIEwgMjU0IDMyNyAKICAgICAgICAgICBDIDI3MiAzMjcsIDI4NiAzMTcsIDI4NiAzMDAgCiAgICAgICAgICAgQyAyODYgMjgzLCAyNzIgMjczLCAyNTQgMjczIFoiIAogICAgICAgIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+">
+  <link rel="apple-touch-icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEyNCIgZmlsbD0iIzI5MTI0OSIvPgogIDwhLS0gSGlsbyBibGFuY28gc3VwZXJpb3IgLS0+CiAgPHBhdGggZD0iTSA1MiAxMDEgUSAyNTYgMTEzIDQ2MCAxMDEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgoKICA8IS0tIEJhbmRlcmluZXMgZGUgcGFwZWwgcGljYWRvIGZlc3Rpdm8gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAsIDEwNSkiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRTYwMDdBIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyLCAxMDcpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iI0ZGQkEwOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNCwgMTA4KSI+CiAgICA8cGF0aCBkPSJNIDAgMCBMIDY0IDAgTCA2NCA2NCBMIDUzIDUzIEwgNDIgNjQgTCAzMiA1MiBMIDIyIDY0IEwgMTEgNTMgTCAwIDY0IFoiIGZpbGw9IiMwMEJBNjgiLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMjQiIHI9IjkuNSIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxNyw0NSAyNSw0NSAyMSwzNyIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzOSw0NSA0Nyw0NSA0MywzNyIgZmlsbD0iIzI5MTI0OSIvPgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTYsIDEwNykiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRkY2OTAwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY4LCAxMDUpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iIzAwQjREOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgoKICA8IS0tIFBpbiBkZSBVYmljYWNpw7NuIE5hcmFuamEgLS0+CiAgPHBhdGggZD0iTSAyNTYgMTk1IAogICAgICAgICAgIEMgMTk4IDE5NSwgMTUyIDI0MSwgMTUyIDI5OSAKICAgICAgICAgICBDIDE1MiAzNTUsIDIzMCA0MzIsIDI1NiA0NTUgCiAgICAgICAgICAgQyAyODIgNDMyLCAzNjAgMzU1LCAzNjAgMjk5IAogICAgICAgICAgIEMgMzYwIDI0MSwgMzE0IDE5NSwgMjU2IDE5NSBaIiAKICAgICAgICBmaWxsPSIjRkY2ODAwIi8+CgogIDwhLS0gTGV0cmEgRCBibGFuY2EgYm9sZCBwcm9wb3JjaW9uYWRhIC0tPgogIDxwYXRoIGQ9Ik0gMjA4IDI0NSAKICAgICAgICAgICBMIDI1NSAyNDUgCiAgICAgICAgICAgQyAyODcgMjQ1LCAzMTggMjY2LCAzMTggMzAwIAogICAgICAgICAgIEMgMzE4IDMzNCwgMjg3IDM1NSwgMjU1IDM1NSAKICAgICAgICAgICBMIDIwOCAzNTUgWiAKICAgICAgICAgICBNIDI0MCAyNzMgCiAgICAgICAgICAgTCAyNDAgMzI3IAogICAgICAgICAgIEwgMjU0IDMyNyAKICAgICAgICAgICBDIDI3MiAzMjcsIDI4NiAzMTcsIDI4NiAzMDAgCiAgICAgICAgICAgQyAyODYgMjgzLCAyNzIgMjczLCAyNTQgMjczIFoiIAogICAgICAgIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+">
+  <title>De Tianguis V1.5 - CDMX & Edomex</title>
+
+  <!-- PWA Manifest Embebido Dinámicamente -->
+  <link rel="manifest" id="pwa-manifest">
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>tailwind.config = { darkMode: 'class' };</script>
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js"></script>
+
+  <style>
+    body, html {
+      margin: 0; padding: 0; height: 100%; width: 100%; overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: #f8fafc; -webkit-tap-highlight-color: transparent;
+    }
+    #map { height: 100%; width: 100%; z-index: 10; }
+    .dark-tiles .leaflet-tile {
+      filter: brightness(0.6) invert(1) contrast(1.2) hue-rotate(200deg) saturate(0.25) !important;
+    }
+    .custom-scrollbar::-webkit-scrollbar { display: none; }
+    .custom-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .bottom-sheet { transition: transform 0.3s cubic-bezier(0.16, 1, 0.3, 1), height 0.3s cubic-bezier(0.16, 1, 0.3, 1); }
+    @media (min-width: 768px) {
+      .bottom-sheet {
+        position: absolute; top: 0; bottom: 0; left: 0; width: 430px; height: 100% !important;
+        max-height: 100vh !important; border-radius: 0 24px 24px 0; border-top: none;
+        border-right: 1px solid rgba(226, 232, 240, 0.9); box-shadow: 15px 0 40px rgba(0, 0, 0, 0.15); z-index: 35;
+      }
+      .sheet-handle-container { display: none !important; }
+    }
+    .tianguis-pin {
+      display: flex; align-items: center; justify-content: center; width: 38px; height: 38px;
+      border-radius: 50%; color: white; border: 2px solid #ffffff; transition: transform 0.2s ease; cursor: pointer;
+    }
+    .tianguis-pin:hover, .tianguis-pin.active { transform: scale(1.18); background: #be185d !important; }
+    .parking-pin { display: flex; align-items: center; justify-content: center; width: 30px; height: 30px; border-radius: 8px; background: #2563eb; color: white; font-weight: 800; font-size: 14px; border: 2px solid #fff; cursor: pointer; }
+    .metro-pin { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #dc2626; color: white; font-weight: 800; font-size: 11px; border: 2px solid #fff; }
+    .metrobus-pin { display: flex; align-items: center; justify-content: center; width: 28px; height: 28px; border-radius: 50%; background: #ea580c; color: white; font-weight: 800; font-size: 9px; border: 2px solid #fff; }
+    .gem-pin {
+      display: flex; align-items: center; justify-content: center; width: 32px; height: 32px;
+      border-radius: 50%; background: #f59e0b; color: white; font-size: 15px; border: 2px solid #fff;
+      box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7);
+      animation: pulse-gem 1.8s infinite;
+      cursor: pointer;
+    }
+    @keyframes pulse-gem {
+      0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.7); }
+      70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+      100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+    }
+    .map-crosshair { cursor: crosshair !important; }
+    .segment-vertex-handle { width: 22px; height: 22px; border-radius: 9999px; background: #f59e0b; border: 3px solid #ffffff; box-shadow: 0 2px 9px rgba(15,23,42,.55); cursor: grab; touch-action: none; }
+    .segment-vertex-handle:active { cursor: grabbing; transform: scale(1.12); }
+
+
+    /* De Tianguis V1.2: navegación y superficies optimizadas para móvil */
+    .mobile-brand-bar { box-shadow: 0 10px 28px rgba(33, 13, 61, .22); }
+    .mobile-bottom-nav {
+      position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
+      display: grid; grid-template-columns: repeat(5, minmax(0, 1fr));
+      min-height: 68px; padding: 7px 8px calc(7px + env(safe-area-inset-bottom));
+      background: rgba(255,255,255,.96); border-top: 1px solid rgba(226,232,240,.9);
+      box-shadow: 0 -8px 28px rgba(15,23,42,.12); backdrop-filter: blur(16px);
+    }
+    .dark .mobile-bottom-nav { background: rgba(15,23,42,.96); border-color: rgba(51,65,85,.8); }
+    .bottom-nav-btn {
+      min-width: 0; min-height: 50px; display:flex; flex-direction:column; align-items:center;
+      justify-content:center; gap:3px; border-radius:14px; color:#64748b;
+      font-size:10px; font-weight:700; letter-spacing:.01em; position:relative;
+      -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+    }
+    .bottom-nav-btn svg { width:20px; height:20px; }
+    .bottom-nav-btn.active { color:#4A2083; background:#f3eefe; }
+    .dark .bottom-nav-btn.active { color:#fcd34d; background:rgba(74,32,131,.28); }
+    .bottom-nav-btn:active { transform:scale(.96); }
+    .bottom-nav-badge { position:absolute; top:1px; margin-left:24px; min-width:16px; height:16px; padding:0 4px; border-radius:99px; background:#e11d48; color:white; font-size:9px; line-height:16px; }
+    .bottom-sheet.mobile-nav-aware { bottom:calc(68px + env(safe-area-inset-bottom)); max-height:calc(78vh - 68px); }
+    .more-menu-panel { box-shadow:0 18px 55px rgba(15,23,42,.24); backdrop-filter:blur(18px); }
+    .more-menu-action { min-height:62px; display:flex; align-items:center; gap:10px; padding:10px 12px; border:1px solid #e2e8f0; border-radius:15px; text-align:left; font-size:12px; font-weight:700; color:#334155; background:rgba(248,250,252,.94); }
+    .dark .more-menu-action { color:#e2e8f0; border-color:#334155; background:rgba(30,41,59,.94); }
+    .more-menu-action:active { transform:scale(.98); }
+    .tianguis-list-card { box-shadow:0 5px 16px rgba(15,23,42,.055); transition:transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+    .tianguis-list-card:active { transform:scale(.992); }
+    .dark .tianguis-list-card { box-shadow:0 5px 16px rgba(0,0,0,.12); }
+    @media (min-width:768px) {
+      .bottom-sheet.mobile-nav-aware { bottom:0; max-height:100vh; }
+      .mobile-bottom-nav, .mobile-brand-bar, .more-menu-panel { display:none !important; }
+    }
+    @media (max-width:380px) {
+      .mobile-brand-tagline { display:none; }
+      .day-filter-btn { font-size:10px !important; }
+    }
+  </style>
+</head>
+<body class="relative flex flex-col h-full w-full select-none text-slate-800 bg-slate-50 dark:bg-slate-950 dark:text-slate-100">
+
+  <!-- SPLASH SCREEN -->
+  <div id="splashScreen" class="fixed inset-0 z-50 bg-[#210D3D] flex flex-col items-center justify-center text-white transition-opacity duration-700">
+    <div class="w-20 h-20 bg-white/10 rounded-3xl backdrop-blur-md border border-white/20 flex items-center justify-center mb-4 shadow-2xl animate-bounce">
+      <i data-lucide="store" class="w-10 h-10 text-amber-300"></i>
+    </div>
+    <h1 class="text-2xl font-black tracking-wide text-white">De Tianguis</h1>
+    <p class="text-xs text-amber-300 font-semibold mt-0.5">CDMX & Edomex</p>
+    <p class="text-xs text-purple-200 mt-1">Directorio, horarios en vivo y rutas</p>
+    <div class="mt-6 w-7 h-7 border-[3px] border-purple-300 border-t-transparent rounded-full animate-spin"></div>
+  </div>
+
+  <!-- MAPA -->
+  <div id="map" class="absolute inset-0"></div>
+
+  <!-- AVISO INSTALAR APP PWA -->
+  <div id="pwaInstallBanner" class="hidden absolute top-2 inset-x-3 md:left-[440px] md:right-auto z-40 bg-[#210D3D] text-white px-4 py-2.5 rounded-2xl shadow-2xl flex items-center justify-between gap-3 text-xs border border-[#3C196A]">
+    <div class="flex items-center gap-2">
+      <i data-lucide="smartphone" class="w-4 h-4 text-amber-300 shrink-0"></i>
+      <span>Instala la app en tu teléfono para abrirla sin navegador</span>
+    </div>
+    <div class="flex items-center gap-1.5 shrink-0">
+      <button id="pwaInstallBtn" class="bg-teal-600 hover:bg-purple-500 text-white font-bold px-2.5 py-1 rounded-xl text-xs">Instalar</button>
+      <button onclick="dismissPwaBanner()" class="p-1 text-amber-300 hover:text-white"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+  </div>
+
+  <!-- BANNERS DE ACCIÓN -->
+  <div id="userPreviewBanner" class="hidden absolute top-3 left-1/2 -translate-x-1/2 z-40 bg-slate-900 text-white px-4 py-2 rounded-2xl shadow-2xl flex items-center space-x-3 text-xs font-semibold border border-slate-700">
+    <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+    <span>Vista previa de Usuario</span>
+    <button onclick="exitUserPreview()" class="bg-[#3C196A] hover:bg-[#291249] text-white px-2.5 py-1 rounded-xl text-xs font-bold transition">Salir &rarr;</button>
+  </div>
+
+  <div id="pickingCoordsBanner" class="hidden absolute top-4 left-1/2 -translate-x-1/2 z-40 bg-[#291249] text-white px-5 py-2 rounded-full shadow-2xl flex items-center space-x-3 text-xs font-medium animate-bounce border-2 border-white">
+    <i data-lucide="map-pin" class="w-4 h-4 text-blue-300"></i>
+    <span>Haz clic en el mapa para marcar el tianguis</span>
+    <button onclick="cancelPickingCoords()" class="ml-2 bg-teal-950 px-2 py-0.5 rounded text-[11px]">Cancelar</button>
+  </div>
+
+  <div id="drawingSegmentBanner" class="hidden absolute top-4 left-1/2 -translate-x-1/2 z-40 bg-blue-700 text-white px-4 py-2 rounded-full shadow-2xl flex items-center space-x-2 text-xs font-semibold border-2 border-white">
+    <i data-lucide="edit-3" class="w-4 h-4"></i>
+    <span id="drawingBannerText">Clic en las calles para trazar</span>
+    <button onclick="undoLastDrawingPoint()" class="bg-amber-600 hover:bg-amber-700 px-2.5 py-1 rounded-lg text-xs font-bold flex items-center gap-1"><i data-lucide="undo-2" class="w-3.5 h-3.5"></i> Deshacer</button>
+    <button onclick="finishDrawingSegment()" class="bg-emerald-600 hover:bg-emerald-700 px-3 py-1 rounded-lg text-xs font-bold">Guardar</button>
+    <button onclick="cancelDrawingSegment()" class="bg-blue-950 px-2 py-1 rounded-lg text-xs">Cancelar</button>
+  </div>
+
+  <div id="segmentMoveBanner" class="hidden absolute top-28 md:top-16 left-1/2 -translate-x-1/2 z-40 bg-amber-500 text-slate-950 px-4 py-2 rounded-2xl shadow-2xl flex flex-wrap items-center justify-center gap-2 text-xs font-bold border-2 border-white max-w-[94vw]">
+    <i data-lucide="move" class="w-4 h-4"></i>
+    <span id="segmentMoveBannerText">Arrastra los puntos para acomodar la ruta</span>
+    <button onclick="finishMovingSegment()" class="bg-emerald-700 text-white px-3 py-1.5 rounded-lg font-bold">Guardar posición</button>
+    <button onclick="cancelMovingSegment()" class="bg-slate-900 text-white px-3 py-1.5 rounded-lg font-bold">Cancelar</button>
+  </div>
+
+  <div id="toast" class="hidden absolute top-4 left-1/2 -translate-x-1/2 z-40 bg-[#291249] text-white px-4 py-2 rounded-full shadow-2xl flex items-center gap-2 text-xs font-medium border-2 border-white max-w-[92vw]"></div>
+
+  <!-- CABECERA DE CONTROLES -->
+  <header class="absolute top-2.5 inset-x-3 md:left-[450px] md:top-3 md:right-4 z-30 flex flex-col gap-2 pointer-events-none">
+    <div class="mobile-brand-bar md:hidden pointer-events-auto flex items-center justify-between gap-3 px-3 py-2.5 rounded-2xl bg-[#291249] text-white border border-[#4A2083]">
+      <div class="flex items-center gap-2.5 min-w-0">
+        <div class="w-9 h-9 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center shrink-0"><i data-lucide="store" class="w-5 h-5 text-amber-300"></i></div>
+        <div class="min-w-0 leading-tight"><div class="font-extrabold text-sm tracking-wide">De Tianguis</div><div class="mobile-brand-tagline text-[10px] text-purple-200">CDMX &amp; Estado de México</div></div>
+      </div>
+      <span class="text-[9px] font-extrabold tracking-wider uppercase text-amber-300 bg-white/10 px-2.5 py-1.5 rounded-full shrink-0">Explora cerca</span>
+    </div>
+    <div class="flex items-center gap-2 pointer-events-auto bg-white/95 dark:bg-slate-900/95 backdrop-blur-md p-2 rounded-2xl shadow-xl border border-slate-200/80 dark:border-slate-800 w-full flex-1">
+      <div class="relative flex-1 bg-slate-100/80 dark:bg-slate-800 rounded-xl flex items-center px-3 py-2 border border-slate-200 dark:border-slate-700">
+        <i data-lucide="search" class="w-4 h-4 text-slate-400 mr-2 shrink-0"></i>
+        <input 
+          id="searchInput" 
+          type="text" 
+          placeholder="Busca tianguis, productos o alcaldías..." 
+          class="w-full text-xs sm:text-sm bg-transparent outline-none placeholder:text-slate-400 text-slate-800 dark:text-slate-100 font-medium"
+        />
+        <button id="clearSearchBtn" class="hidden text-slate-400 hover:text-slate-600 p-1"><i data-lucide="x" class="w-4 h-4"></i></button>
+      </div>
+
+      <!-- BOTÓN FAVORITOS RÁPIDO -->
+      <button id="toggleFavoritesFilterBtn" onclick="toggleFavoritesFilter()" class="hidden sm:flex bg-white dark:bg-slate-800 px-2.5 py-2 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 text-xs font-bold text-rose-600 dark:text-rose-400 shrink-0 flex items-center gap-1" title="Ver Favoritos">
+        <i data-lucide="heart" class="w-4 h-4 fill-rose-500 text-rose-500"></i>
+        <span id="favCountBadge" class="hidden bg-rose-100 text-rose-700 text-[10px] font-extrabold px-1.5 rounded-full">0</span>
+      </button>
+
+      <!-- BOTÓN ESTACIONAMIENTOS -->
+      <button id="toggleParkingBtn" onclick="toggleParkingLayer()" class="hidden sm:flex bg-white dark:bg-slate-800 px-2.5 py-2 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 text-xs font-bold text-blue-600 dark:text-blue-400 shrink-0 flex items-center gap-1" title="Estacionamientos">
+        <span class="w-5 h-5 rounded-md bg-blue-600 text-white flex items-center justify-center font-extrabold text-[11px]">P</span>
+        <span class="hidden sm:inline">Parkings</span>
+      </button>
+
+      <!-- BOTÓN TRANSPORTE -->
+      <button id="toggleTransitBtn" onclick="toggleTransitLayer()" class="hidden sm:flex bg-white dark:bg-slate-800 px-2.5 py-2 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 text-xs font-bold text-red-600 dark:text-red-400 shrink-0 flex items-center gap-1" title="Transporte">
+        <span class="w-5 h-5 rounded-md bg-red-600 text-white flex items-center justify-center font-extrabold text-[10px]">M</span>
+        <span class="hidden sm:inline">Metro</span>
+      </button>
+
+      <!-- BOTÓN MODO OSCURO -->
+      <button onclick="toggleDarkMode()" class="bg-white dark:bg-slate-800 p-2 rounded-xl shadow-sm border border-slate-200 dark:border-slate-700 text-amber-500 shrink-0">
+        <i data-lucide="moon" id="darkModeIcon" class="w-4 h-4"></i>
+      </button>
+
+      <!-- BOTÓN ADMIN -->
+      <button id="adminHeaderBtn" onclick="openAdminModal()" class="bg-[#3C196A] hover:bg-[#291249] text-white p-2 rounded-xl shadow-sm shrink-0" title="Panel Administrador">
+        <i data-lucide="shield" class="w-4 h-4"></i>
+      </button>
+    </div>
+
+    <!-- BARRA DÍAS Y CATEGORÍAS -->
+    <div class="pointer-events-auto flex flex-col gap-1.5 w-full">
+      <!-- Filtro Días -->
+      <div class="flex items-center gap-1.5 overflow-x-auto py-1 px-2 custom-scrollbar bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-2xl shadow-md border border-slate-200/80 dark:border-slate-800">
+        <button onclick="setFilterDay('ALL')" id="day-ALL" class="day-filter-btn px-2.5 py-1 rounded-xl text-xs font-bold shadow-sm bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 shrink-0">Todos</button>
+        <button onclick="setFilterDay('HOY')" id="day-HOY" class="day-filter-btn px-2.5 py-1 rounded-xl text-xs font-bold shadow-sm bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0 flex items-center gap-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span> Hoy
+        </button>
+        <button onclick="setFilterDay('OPEN_NOW')" id="day-OPEN_NOW" class="day-filter-btn px-2.5 py-1 rounded-xl text-xs font-bold shadow-sm bg-white dark:bg-slate-800 text-emerald-700 dark:text-emerald-400 border border-slate-200 dark:border-slate-700 shrink-0 flex items-center gap-1">
+          <span class="w-2 h-2 rounded-full bg-emerald-500"></span> Abiertos Ahora
+        </button>
+        <!-- BOTÓN GIROS / CATEGORÍAS -->
+        <button onclick="toggleLegend(true)" id="headerGirosBtn" class="day-filter-btn px-2.5 py-1 rounded-xl text-xs font-bold shadow-sm bg-white dark:bg-slate-800 text-[#4A2083] dark:text-purple-300 border border-purple-300 dark:border-[#3C196A] hover:bg-purple-50 shrink-0 flex items-center gap-1">
+          <span>🎨</span> <span id="headerGirosText">Giros / Calles</span>
+        </button>
+        <button onclick="setFilterDay('Lun')" id="day-Lun" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Lun</button>
+        <button onclick="setFilterDay('Mar')" id="day-Mar" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Mar</button>
+        <button onclick="setFilterDay('Mié')" id="day-Mié" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Mié</button>
+        <button onclick="setFilterDay('Jue')" id="day-Jue" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Jue</button>
+        <button onclick="setFilterDay('Vie')" id="day-Vie" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Vie</button>
+        <button onclick="setFilterDay('Sáb')" id="day-Sáb" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Sáb</button>
+        <button onclick="setFilterDay('Dom')" id="day-Dom" class="day-filter-btn px-2 py-1 rounded-xl text-xs font-semibold bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 shrink-0">Dom</button>
+      </div>
+
+
+    </div>
+  </header>
+
+  <!-- MODAL / DRAWER INTERACTIVO: DISTRIBUCIÓN EN CALLES Y GIROS (NO ESTORBA EL MAPA) -->
+  <div id="legendPanel" class="hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-end sm:items-center justify-center p-0 sm:p-4">
+    <div class="bg-white dark:bg-slate-900 w-full sm:max-w-md rounded-t-3xl sm:rounded-3xl p-5 shadow-2xl border border-slate-200 dark:border-slate-800 max-h-[85vh] flex flex-col animate-in fade-in slide-in-from-bottom duration-200">
+      
+      <!-- Tirador visual en móvil -->
+      <div class="w-12 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full mx-auto mb-3 sm:hidden"></div>
+
+      <div class="flex items-center justify-between pb-3 mb-2 border-b border-slate-100 dark:border-slate-800">
+        <div>
+          <span class="font-extrabold text-slate-800 dark:text-slate-100 uppercase tracking-wider text-xs block">Distribución en Calles</span>
+          <span class="text-xs text-slate-500 dark:text-slate-400">Toca un giro para ver sus tramos en el mapa</span>
+        </div>
+        <button onclick="toggleLegend(false)" class="text-slate-400 hover:text-slate-600 dark:hover:text-slate-200 p-1.5 rounded-xl bg-slate-100 dark:bg-slate-800">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- BOTÓN RESTABLECER / TODOS LOS GIROS -->
+      <button onclick="setCategoryFilter('ALL')" id="legend-btn-ALL" class="legend-cat-btn w-full mb-2 flex items-center justify-between px-3 py-2 rounded-xl font-bold transition text-xs bg-[#291249] text-white shadow-sm">
+        <span class="flex items-center gap-2.5">
+          <span class="w-3 h-3 rounded-full bg-teal-300"></span>
+          <span>✨ Todos los giros (Ver mapa completo)</span>
+        </span>
+        <span id="legend-check-ALL" class="text-xs">✓</span>
+      </button>
+
+      <!-- LISTA DE GIROS COMERCIALES INTERACTIVOS -->
+      <div class="space-y-1.5 overflow-y-auto pr-1 custom-scrollbar text-xs flex-1">
+        <button onclick="setCategoryFilter('ropa')" id="legend-btn-ropa" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#E11D48"></span>
+            <span class="font-semibold">Ropa y paca</span>
+          </span>
+          <span id="legend-check-ropa" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('cháchar')" id="legend-btn-chachar" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#D97706"></span>
+            <span class="font-semibold">Chácharas y vintage</span>
+          </span>
+          <span id="legend-check-chachar" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('comida')" id="legend-btn-comida" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#F59E0B"></span>
+            <span class="font-semibold">Comida y garnachas</span>
+          </span>
+          <span id="legend-check-comida" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('videojuego')" id="legend-btn-videojuegos" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#8B5CF6"></span>
+            <span class="font-semibold">Videojuegos y juguetes</span>
+          </span>
+          <span id="legend-check-videojuegos" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('zapato')" id="legend-btn-zapatos" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#0284C7"></span>
+            <span class="font-semibold">Zapatos y tenis</span>
+          </span>
+          <span id="legend-check-zapatos" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('joyería')" id="legend-btn-joyeria" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#EC4899"></span>
+            <span class="font-semibold">Joyería y accesorios</span>
+          </span>
+          <span id="legend-check-joyeria" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('verdura')" id="legend-btn-verduras" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#10B981"></span>
+            <span class="font-semibold">Verduras y canasta</span>
+          </span>
+          <span id="legend-check-verduras" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('electrónic')" id="legend-btn-electronica" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#3B82F6"></span>
+            <span class="font-semibold">Electrónica y aparatos</span>
+          </span>
+          <span id="legend-check-electronica" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+
+        <button onclick="setCategoryFilter('artesanía')" id="legend-btn-artesanias" class="legend-cat-btn w-full flex items-center justify-between px-3 py-2 rounded-xl text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800/80 transition text-left">
+          <span class="flex items-center gap-3">
+            <span class="w-4 h-4 rounded-full shrink-0 shadow-sm" style="background:#EA580C"></span>
+            <span class="font-semibold">Artesanías y arte</span>
+          </span>
+          <span id="legend-check-artesanias" class="hidden text-[#3C196A] font-bold">✓</span>
+        </button>
+      </div>
+
+      <!-- BOTÓN CERRAR Y VER MAPA -->
+      <div class="pt-3 border-t border-slate-100 dark:border-slate-800 mt-2">
+        <button onclick="toggleLegend(false)" class="w-full bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900 font-bold py-2.5 rounded-xl text-xs shadow">
+          Ver resultados en el mapa
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- BOTONES FLOTANTES DE ACCIÓN -->
+  <div class="absolute right-3.5 bottom-32 md:bottom-8 z-30 flex flex-col gap-2">
+    <button id="clearRouteBtn" onclick="clearActiveRoute()" class="hidden bg-pink-600 text-white w-10 h-10 rounded-2xl shadow-lg border border-pink-500 flex items-center justify-center hover:bg-pink-700 transition" title="Quitar ruta"><i data-lucide="x" class="w-5 h-5"></i></button>
+    <button onclick="toggleLegend(true)" class="bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 w-10 h-10 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-800 flex items-center justify-center" title="Distribución de calles"><i data-lucide="palette" class="w-5 h-5 text-[#4A2083]"></i></button>
+    <button onclick="resetCdmxView()" class="bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 w-10 h-10 rounded-2xl shadow-lg border border-slate-200 dark:border-slate-800 flex items-center justify-center" title="Centrar CDMX"><i data-lucide="compass" class="w-5 h-5 text-[#4A2083]"></i></button>
+    <button id="geoBtn" onclick="getUserLocation()" class="bg-[#3C196A] text-white w-10 h-10 rounded-2xl shadow-lg border border-[#4A2083] flex items-center justify-center hover:bg-[#291249] transition" title="Cerca de mí"><i data-lucide="crosshair" class="w-5 h-5"></i></button>
+  </div>
+
+  <!-- PANEL / BOTTOM SHEET -->
+  <div id="bottomSheet" class="bottom-sheet mobile-nav-aware absolute bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md rounded-t-3xl shadow-2xl border-t border-slate-200/80 dark:border-slate-800 flex flex-col max-h-[75vh] h-[115px] md:h-full md:max-h-full">
+    <div onclick="toggleSheet()" class="sheet-handle-container w-full py-2.5 flex flex-col items-center cursor-pointer select-none">
+      <div class="w-10 h-1.5 bg-slate-300 dark:bg-slate-700 rounded-full mb-1"></div>
+      <div class="flex items-center justify-between w-full px-5">
+        <span id="resultsCount" class="text-xs font-bold text-slate-500 uppercase tracking-wider">Tianguis</span>
+        <span id="sheetExpandHint" class="text-xs font-semibold text-[#4A2083] dark:text-purple-300 flex items-center gap-0.5">Ver lista <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i></span>
+      </div>
+    </div>
+
+    <div class="hidden md:flex items-center justify-between px-5 pt-4 pb-2 border-b border-slate-200 dark:border-slate-800">
+      <div class="flex items-center gap-3">
+        <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEyNCIgZmlsbD0iIzI5MTI0OSIvPgogIDwhLS0gSGlsbyBibGFuY28gc3VwZXJpb3IgLS0+CiAgPHBhdGggZD0iTSA1MiAxMDEgUSAyNTYgMTEzIDQ2MCAxMDEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgoKICA8IS0tIEJhbmRlcmluZXMgZGUgcGFwZWwgcGljYWRvIGZlc3Rpdm8gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAsIDEwNSkiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRTYwMDdBIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyLCAxMDcpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iI0ZGQkEwOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNCwgMTA4KSI+CiAgICA8cGF0aCBkPSJNIDAgMCBMIDY0IDAgTCA2NCA2NCBMIDUzIDUzIEwgNDIgNjQgTCAzMiA1MiBMIDIyIDY0IEwgMTEgNTMgTCAwIDY0IFoiIGZpbGw9IiMwMEJBNjgiLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMjQiIHI9IjkuNSIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxNyw0NSAyNSw0NSAyMSwzNyIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzOSw0NSA0Nyw0NSA0MywzNyIgZmlsbD0iIzI5MTI0OSIvPgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTYsIDEwNykiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRkY2OTAwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY4LCAxMDUpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iIzAwQjREOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgoKICA8IS0tIFBpbiBkZSBVYmljYWNpw7NuIE5hcmFuamEgLS0+CiAgPHBhdGggZD0iTSAyNTYgMTk1IAogICAgICAgICAgIEMgMTk4IDE5NSwgMTUyIDI0MSwgMTUyIDI5OSAKICAgICAgICAgICBDIDE1MiAzNTUsIDIzMCA0MzIsIDI1NiA0NTUgCiAgICAgICAgICAgQyAyODIgNDMyLCAzNjAgMzU1LCAzNjAgMjk5IAogICAgICAgICAgIEMgMzYwIDI0MSwgMzE0IDE5NSwgMjU2IDE5NSBaIiAKICAgICAgICBmaWxsPSIjRkY2ODAwIi8+CgogIDwhLS0gTGV0cmEgRCBibGFuY2EgYm9sZCBwcm9wb3JjaW9uYWRhIC0tPgogIDxwYXRoIGQ9Ik0gMjA4IDI0NSAKICAgICAgICAgICBMIDI1NSAyNDUgCiAgICAgICAgICAgQyAyODcgMjQ1LCAzMTggMjY2LCAzMTggMzAwIAogICAgICAgICAgIEMgMzE4IDMzNCwgMjg3IDM1NSwgMjU1IDM1NSAKICAgICAgICAgICBMIDIwOCAzNTUgWiAKICAgICAgICAgICBNIDI0MCAyNzMgCiAgICAgICAgICAgTCAyNDAgMzI3IAogICAgICAgICAgIEwgMjU0IDMyNyAKICAgICAgICAgICBDIDI3MiAzMjcsIDI4NiAzMTcsIDI4NiAzMDAgCiAgICAgICAgICAgQyAyODYgMjgzLCAyNzIgMjczLCAyNTQgMjczIFoiIAogICAgICAgIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+" alt="Logo" class="w-9 h-9 rounded-xl shadow-md shrink-0"/>
+        <div>
+          <h2 id="appNameDisplay" class="font-extrabold text-base text-slate-900 dark:text-slate-100 leading-tight">De Tianguis</h2>
+          <p id="resultsCountPc" class="text-xs font-semibold text-[#4A2083] dark:text-purple-300">CDMX & Edomex</p>
+        </div>
+      </div>
+    </div>
+
+    <div id="sheetContent" class="flex-1 overflow-y-auto px-4 pb-6 pt-2 custom-scrollbar">
+      <div id="listView" class="grid grid-cols-1 gap-2.5"></div>
+      <div id="detailView" class="hidden flex-col gap-3"></div>
+    </div>
+  </div>
+
+  <!-- MENÚ RÁPIDO: OPCIONES QUE NO CABEN EN LA BARRA SUPERIOR -->
+  <div id="moreMenuPanel" class="more-menu-panel hidden fixed bottom-[calc(76px+env(safe-area-inset-bottom))] right-3 z-[45] w-[min(90vw,330px)] rounded-3xl border border-slate-200 dark:border-slate-700 bg-white/95 dark:bg-slate-900/95 p-3">
+    <div class="flex items-center justify-between px-1 pb-2">
+      <div><div class="font-extrabold text-sm text-slate-900 dark:text-white">Más opciones</div><div class="text-[10px] text-slate-500">Herramientas de De Tianguis</div></div>
+      <button onclick="closeMoreMenu()" class="w-8 h-8 rounded-xl bg-slate-100 dark:bg-slate-800 flex items-center justify-center" aria-label="Cerrar menú"><i data-lucide="x" class="w-4 h-4"></i></button>
+    </div>
+    <div class="grid grid-cols-2 gap-2">
+      <button class="more-menu-action" onclick="handleMoreAction('parking')"><span class="w-9 h-9 rounded-xl bg-blue-100 text-blue-700 flex items-center justify-center"><i data-lucide="car-front" class="w-5 h-5"></i></span><span>Estacionamientos</span></button>
+      <button class="more-menu-action" onclick="handleMoreAction('transit')"><span class="w-9 h-9 rounded-xl bg-red-100 text-red-700 flex items-center justify-center"><i data-lucide="bus-front" class="w-5 h-5"></i></span><span>Transporte</span></button>
+      <button class="more-menu-action" onclick="handleMoreAction('categories')"><span class="w-9 h-9 rounded-xl bg-amber-100 text-amber-700 flex items-center justify-center"><i data-lucide="tags" class="w-5 h-5"></i></span><span>Giros y categorías</span></button>
+      <button class="more-menu-action" onclick="handleMoreAction('theme')"><span class="w-9 h-9 rounded-xl bg-purple-100 text-purple-700 flex items-center justify-center"><i data-lucide="moon-star" class="w-5 h-5"></i></span><span>Modo de pantalla</span></button>
+      <button class="more-menu-action col-span-2" onclick="handleMoreAction('admin')"><span class="w-9 h-9 rounded-xl bg-[#291249] text-amber-300 flex items-center justify-center"><i data-lucide="shield-check" class="w-5 h-5"></i></span><span>Panel de administración</span></button>
+    </div>
+  </div>
+
+  <!-- NAVEGACIÓN INFERIOR PARA CELULARES -->
+  <nav id="mobileBottomNav" class="mobile-bottom-nav md:hidden" aria-label="Navegación principal">
+    <button type="button" class="bottom-nav-btn active" data-nav="map" onclick="handleBottomNav('map')"><i data-lucide="map" class="w-5 h-5"></i><span>Mapa</span></button>
+    <button type="button" class="bottom-nav-btn" data-nav="search" onclick="handleBottomNav('search')"><i data-lucide="search" class="w-5 h-5"></i><span>Buscar</span></button>
+    <button type="button" class="bottom-nav-btn" data-nav="favorites" onclick="handleBottomNav('favorites')"><i data-lucide="heart" class="w-5 h-5"></i><span>Favoritos</span><span id="favCountBadgeNav" class="bottom-nav-badge hidden">0</span></button>
+    <button type="button" class="bottom-nav-btn" data-nav="nearby" onclick="handleBottomNav('nearby')"><i data-lucide="locate-fixed" class="w-5 h-5"></i><span>Cerca de mí</span></button>
+    <button type="button" class="bottom-nav-btn" data-nav="more" onclick="handleBottomNav('more')" aria-expanded="false"><i data-lucide="menu" class="w-5 h-5"></i><span>Más</span></button>
+  </nav>
+
+  <!-- MODAL ADMIN -->
+  <div id="adminModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+    <div class="bg-white dark:bg-slate-900 rounded-3xl shadow-2xl border border-slate-200 dark:border-slate-800 w-full max-w-lg overflow-hidden flex flex-col max-h-[90vh]">
+      <div class="bg-[#210D3D] text-white px-5 py-4 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <i data-lucide="shield-check" class="w-5 h-5 text-amber-300"></i>
+          <div>
+            <h3 class="font-bold text-base leading-tight">Panel Administrador</h3>
+            <p class="text-[11px] text-purple-200">Gestión cartográfica, joyas y respaldo CSV/JSON</p>
+          </div>
+        </div>
+        <button onclick="closeAdminModal()" class="text-purple-200 hover:text-white p-1"><i data-lucide="x" class="w-5 h-5"></i></button>
+      </div>
+
+      <!-- ACCESO DE ADMINISTRADOR: CLAVE DE LA HOJA -->
+      <div id="adminPinView" class="p-6 flex flex-col items-center text-center">
+        <div class="w-12 h-12 rounded-2xl bg-purple-50 text-[#4A2083] flex items-center justify-center mb-3"><i data-lucide="shield-check" class="w-6 h-6"></i></div>
+        <h4 class="font-bold text-slate-800 dark:text-slate-100 text-sm mb-1">Acceso de administrador</h4>
+        <p class="text-xs text-slate-500 mb-4">Escribe la clave de administrador de tu hoja de cálculo.</p>
+        <input id="adminPasswordInput" type="password" autocomplete="current-password" placeholder="Clave de administrador" onkeydown="if(event.key==='Enter')signInAdmin()" class="w-full max-w-xs px-3 py-2.5 border-2 border-slate-300 dark:border-slate-700 rounded-xl bg-transparent outline-none mb-3 text-sm" />
+        <button onclick="signInAdmin()" class="w-full max-w-xs bg-[#3C196A] hover:bg-[#291249] text-white font-bold py-2.5 rounded-xl transition text-sm">Entrar</button>
+        <p class="text-[10px] text-slate-500 mt-2 max-w-xs">Es la propiedad CLAVE que definiste en Apps Script. No la compartas.</p>
+        <p id="adminAuthError" class="hidden text-xs text-red-600 dark:text-red-400 mt-3" role="alert" aria-live="polite"></p>
+      </div>
+
+      <!-- VISTA INTERIOR ADMIN -->
+      <div id="adminFormView" class="hidden flex-1 overflow-hidden flex flex-col">
+        <div class="grid grid-cols-3 gap-2 px-3 pt-3 pb-2 bg-white dark:bg-slate-900">
+          <div class="rounded-2xl p-2.5 bg-purple-50 dark:bg-purple-950/40 border border-purple-100 dark:border-purple-900"><div class="text-[9px] font-bold uppercase text-purple-700 dark:text-purple-300">Tianguis</div><div id="adminSummaryTianguis" class="text-xl font-black text-[#291249] dark:text-white">0</div></div>
+          <div class="rounded-2xl p-2.5 bg-blue-50 dark:bg-blue-950/40 border border-blue-100 dark:border-blue-900"><div class="text-[9px] font-bold uppercase text-blue-700 dark:text-blue-300">Calles</div><div id="adminSummarySegments" class="text-xl font-black text-blue-900 dark:text-white">0</div></div>
+          <div class="rounded-2xl p-2.5 bg-amber-50 dark:bg-amber-950/40 border border-amber-100 dark:border-amber-900"><div class="text-[9px] font-bold uppercase text-amber-700 dark:text-amber-300">Joyas</div><div id="adminSummaryGems" class="text-xl font-black text-amber-900 dark:text-white">0</div></div>
+        </div>
+        <div class="mx-3 mb-2 p-3 rounded-2xl border border-teal-200 dark:border-teal-900 bg-teal-50 dark:bg-teal-950/30 text-xs space-y-2">
+          <div class="flex items-center justify-between gap-2"><b class="text-teal-900 dark:text-teal-200">Base de datos compartida</b><button onclick="signOutAdmin()" class="text-[11px] font-bold text-slate-600 dark:text-slate-300 underline">Cerrar sesión</button></div>
+          <p id="cloudSyncStatus" class="text-teal-800 dark:text-teal-300 break-words" style="overflow-wrap:anywhere" aria-live="polite">Conectando con la hoja…</p>
+          <button onclick="uploadLocalCatalogToCloud()" class="w-full bg-teal-700 hover:bg-teal-800 text-white font-bold py-2 rounded-xl">Subir / actualizar catálogo en la hoja</button>
+          <button onclick="testSheetConnection()" class="w-full bg-white dark:bg-slate-800 border border-teal-300 dark:border-teal-800 text-teal-900 dark:text-teal-200 font-bold py-2 rounded-xl">Probar conexión con la hoja</button>
+          <p class="text-[10px] text-slate-600 dark:text-slate-400">Tus cambios se sincronizan automáticamente cuando hay conexión. Usa el botón para migrar tu catálogo y recorridos actuales por primera vez.</p>
+        </div>
+        <div class="flex border-b border-slate-200 dark:border-slate-800 bg-slate-50 dark:bg-slate-800 px-4 pt-2.5 gap-2 text-xs overflow-x-auto">
+          <button onclick="switchAdminTab('create')" id="tabCreateBtn" class="px-3 py-1.5 font-bold border-b-2 border-[#3C196A] text-[#291249] dark:text-purple-300">+ Registrar</button>
+          <button onclick="switchAdminTab('manage')" id="tabManageBtn" class="px-3 py-1.5 font-semibold text-slate-500">⚙️ Tianguis (<span id="adminTianguisCount">0</span>)</button>
+          <button onclick="switchAdminTab('backup')" id="tabBackupBtn" class="px-3 py-1.5 font-semibold text-slate-500">💾 Respaldo / CSV</button>
+          <div class="ml-auto flex items-center pb-1">
+            <button onclick="enterUserPreview()" class="bg-amber-100 text-amber-900 font-bold px-2 py-0.5 rounded-lg text-[11px] flex items-center gap-1"><i data-lucide="eye" class="w-3 h-3"></i> Vista Usuario</button>
+          </div>
+        </div>
+
+        <!-- TAB CREAR -->
+        <div id="adminTabCreate" class="flex-1 overflow-y-auto p-4 custom-scrollbar">
+          <form id="newTianguisForm" onsubmit="handleCreateTianguis(event)" class="space-y-3 text-xs">
+            <div>
+              <label class="block font-semibold mb-1">Nombre del tianguis *</label>
+              <input required id="formName" type="text" placeholder="Ej: Tianguis El Chopo" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-semibold mb-1">Alcaldía / Municipio *</label>
+                <input required id="formAlcaldia" type="text" placeholder="Ej: Cuauhtémoc o Neza" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Colonia *</label>
+                <input required id="formColonia" type="text" placeholder="Ej: Roma Norte" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none" />
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-semibold mb-1">Horario inicio (ej: 09:00)</label>
+                <input id="formOpenHour" type="text" value="09:00" placeholder="09:00" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none" />
+              </div>
+              <div>
+                <label class="block font-semibold mb-1">Horario retiro (ej: 18:00)</label>
+                <input id="formCloseHour" type="text" value="18:00" placeholder="18:00" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none" />
+              </div>
+            </div>
+            <div>
+              <div class="flex items-center justify-between mb-1">
+                <label class="font-semibold">Ubicación GPS Central *</label>
+                <button type="button" onclick="startPickingCoords()" class="text-[#4A2083] dark:text-purple-300 font-bold hover:underline flex items-center gap-1 text-[11px]"><i data-lucide="crosshair" class="w-3.5 h-3.5"></i> Marcar en mapa</button>
+              </div>
+              <div class="grid grid-cols-2 gap-2 font-mono">
+                <input required id="formLat" type="number" step="any" placeholder="Latitud" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none text-xs" />
+                <input required id="formLng" type="number" step="any" placeholder="Longitud" class="w-full px-3 py-2 border rounded-xl dark:bg-slate-800 dark:border-slate-700 outline-none text-xs" />
+              </div>
+            </div>
+            <div>
+              <label class="block font-semibold mb-1">Días de instalación *</label>
+              <div class="flex flex-wrap gap-1.5" id="formDaysCheckboxes">
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Lun"> Lun</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Mar"> Mar</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Mié"> Mié</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Jue"> Jue</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Vie"> Vie</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Sáb"> Sáb</label>
+                <label class="flex items-center gap-1 bg-slate-100 dark:bg-slate-800 px-2 py-1 rounded-lg cursor-pointer"><input type="checkbox" value="Dom" checked> Dom</label>
+              </div>
+            </div>
+            <!-- Servicios básicos -->
+            <div>
+              <label class="block font-semibold mb-1">Servicios Sanitarios y Básicos</label>
+              <div class="grid grid-cols-2 gap-2 text-[11px]">
+                <label class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-2 rounded-xl cursor-pointer">
+                  <input type="checkbox" id="formHasToilets" checked> 🚻 Baños disponibles
+                </label>
+                <label class="flex items-center gap-1.5 bg-slate-100 dark:bg-slate-800 p-2 rounded-xl cursor-pointer">
+                  <input type="checkbox" id="formHasSecurity" checked> 👮 Vigilancia / Policía
+                </label>
+              </div>
+            </div>
+            <button type="submit" class="w-full bg-[#3C196A] hover:bg-[#291249] text-white font-bold py-2.5 rounded-xl shadow transition text-xs mt-2">Guardar Tianguis</button>
+          </form>
+        </div>
+
+        <!-- TAB ADMINISTRAR TIANGUIS -->
+        <div id="adminTabManage" class="hidden flex-1 overflow-y-auto p-4 custom-scrollbar space-y-2">
+          <div id="adminTianguisListContainer" class="space-y-2"></div>
+        </div>
+
+        <!-- TAB EDITOR DE CALLES / GIROS / JOYAS -->
+        <div id="adminTabSegments" class="hidden flex-1 overflow-y-auto p-4 custom-scrollbar space-y-3">
+          <div class="flex items-center justify-between border-b pb-2">
+            <button onclick="switchAdminTab('manage')" class="text-xs font-bold text-[#291249] dark:text-purple-300">&larr; Volver</button>
+            <span id="editingTianguisTitle" class="text-xs font-extrabold truncate max-w-[200px]"></span>
+          </div>
+
+          <!-- Trazar Calles -->
+          <div class="p-3 bg-purple-50 dark:bg-slate-800 border rounded-xl space-y-2 text-xs">
+            <h5 class="font-bold text-[#1E0938] dark:text-amber-300 flex items-center gap-1"><i data-lucide="plus-circle" class="w-4 h-4"></i> Trazar tramo por categoría</h5>
+            <div>
+              <label class="block font-semibold mb-0.5">Nombre de la calle o tramo *</label>
+              <input id="segFormStreet" type="text" placeholder="Ej: Calle Matamoros" class="w-full px-2.5 py-1.5 border rounded-lg dark:bg-slate-900 dark:border-slate-700 outline-none" />
+            </div>
+            <div class="grid grid-cols-2 gap-2">
+              <div>
+                <label class="block font-semibold mb-0.5">Giro / Categoría *</label>
+                <select id="segFormCategory" class="w-full px-2 py-1.5 border rounded-lg dark:bg-slate-900 dark:border-slate-700 outline-none bg-white">
+                  <option value="Ropa y paca" data-color="#E11D48" data-style="solid">👗 Ropa y paca</option>
+                  <option value="Chácharas y vintage" data-color="#D97706" data-style="solid">🏺 Chácharas y vintage</option>
+                  <option value="Comida y garnachas" data-color="#F59E0B" data-style="solid">🌮 Comida y garnachas</option>
+                  <option value="Videojuegos y juguetes" data-color="#8B5CF6" data-style="solid">🎮 Videojuegos y juguetes</option>
+                  <option value="Zapatos y tenis" data-color="#0284C7" data-style="solid">👟 Zapatos y tenis</option>
+                  <option value="Joyería y accesorios" data-color="#EC4899" data-style="solid">💍 Joyería y accesorios</option>
+                  <option value="Verduras y canasta" data-color="#10B981" data-style="solid">🥑 Verduras y canasta</option>
+                  <option value="Electrónica y aparatos" data-color="#3B82F6" data-style="solid">🔌 Electrónica y aparatos</option>
+                  <option value="Artesanías y arte" data-color="#EA580C" data-style="solid">🎨 Artesanías y arte</option>
+                  <option value="Estacionamiento libre" data-color="#2563EB" data-style="dashed">🅿️ Estacionamiento libre</option>
+                  <option value="Estación de Metro" data-color="#DC2626" data-style="metro">🚇 Estación de Metro</option>
+                  <option value="Estación de Metrobús" data-color="#EA580C" data-style="metrobus">🚌 Estación de Metrobús</option>
+                </select>
+              </div>
+              <div class="flex items-end">
+                <button type="button" onclick="startDrawingNewSegment()" class="w-full bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 rounded-lg text-xs shadow flex items-center justify-center gap-1">
+                  <i data-lucide="edit-3" class="w-3.5 h-3.5"></i> Empezar Trazo
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Agregar Joyas / Puestos Icónicos -->
+          <div class="p-3 bg-amber-50 dark:bg-slate-800 border border-amber-200 dark:border-amber-900/50 rounded-xl space-y-2 text-xs">
+            <h5 class="font-bold text-amber-900 dark:text-amber-300 flex items-center gap-1"><i data-lucide="sparkles" class="w-4 h-4"></i> Agregar Puesto Icónico / Joya</h5>
+            <div class="grid grid-cols-2 gap-2">
+              <input id="gemFormTitle" type="text" placeholder="Nombre (Ej: Migas La Güera)" class="px-2.5 py-1.5 border rounded-lg dark:bg-slate-900 dark:border-slate-700" />
+              <input id="gemFormNote" type="text" placeholder="Especialidad (Ej: Caldo de pancita)" class="px-2.5 py-1.5 border rounded-lg dark:bg-slate-900 dark:border-slate-700" />
+            </div>
+            <button type="button" onclick="addGemToActiveTianguis()" class="w-full bg-amber-600 hover:bg-amber-700 text-white font-bold py-1.5 rounded-lg text-xs">
+              + Guardar Joya Gastronómica
+            </button>
+          </div>
+
+          <div>
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Tramos registrados en este tianguis:</span>
+            <div id="currentSegmentsListContainer" class="space-y-1.5 mt-2"></div>
+          </div>
+        </div>
+
+        <!-- TAB RESPALDO JSON & EXCEL/CSV -->
+        <div id="adminTabBackup" class="hidden flex-1 overflow-y-auto p-4 custom-scrollbar space-y-4 text-xs">
+          <!-- EXCEL / CSV -->
+          <div class="p-3 bg-emerald-50 dark:bg-slate-800 border border-emerald-200 dark:border-slate-700 rounded-2xl space-y-2">
+            <h5 class="font-bold text-emerald-900 dark:text-emerald-300 flex items-center gap-1"><i data-lucide="table" class="w-4 h-4"></i> Exportar / Importar Excel & Google Sheets (CSV)</h5>
+            <p class="text-slate-600 dark:text-slate-300">Descarga la lista de todos los tianguis con sus horarios, alcaldía y ubicación para abrirla en Excel o subirla a Google Sheets.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="exportToCSV()" class="bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2 rounded-xl transition flex items-center justify-center gap-1">
+                <i data-lucide="sheet" class="w-3.5 h-3.5"></i> Exportar CSV
+              </button>
+              <input type="file" id="csvFileInput" accept=".csv" class="hidden" onchange="importFromCSV(event)" />
+              <button onclick="document.getElementById('csvFileInput').click()" class="bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 text-slate-800 dark:text-slate-100 font-bold py-2 rounded-xl transition flex items-center justify-center gap-1">
+                <i data-lucide="upload" class="w-3.5 h-3.5"></i> Importar CSV
+              </button>
+            </div>
+          </div>
+
+          <!-- JSON BACKUP -->
+          <div class="p-3 bg-blue-50 dark:bg-slate-800 border border-blue-200 dark:border-slate-700 rounded-2xl space-y-2">
+            <h5 class="font-bold text-blue-900 dark:text-blue-300 flex items-center gap-1"><i data-lucide="download" class="w-4 h-4"></i> Respaldo Completo (JSON)</h5>
+            <p class="text-slate-600 dark:text-slate-300">Guarda todas las calles trazadas, líneas geométricas, iconos de joyas y paradas.</p>
+            <div class="grid grid-cols-2 gap-2">
+              <button onclick="downloadDatabaseBackup()" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-2 rounded-xl transition flex items-center justify-center gap-1">
+                <i data-lucide="file-down" class="w-3.5 h-3.5"></i> Guardar JSON
+              </button>
+              <input type="file" id="restoreFileInput" accept=".json" class="hidden" onchange="restoreDatabaseBackup(event)" />
+              <button onclick="document.getElementById('restoreFileInput').click()" class="bg-slate-200 dark:bg-slate-700 hover:bg-slate-300 text-slate-800 dark:text-slate-100 font-bold py-2 rounded-xl transition flex items-center justify-center gap-1">
+                <i data-lucide="file-up" class="w-3.5 h-3.5"></i> Cargar JSON
+              </button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+
+  <script>
+    // Configurar PWA dinámicamente vía Blob
+    (function setupPWA() {
+      const manifest = {
+        name: "De Tianguis CDMX & Edomex",
+        short_name: "DeTianguis",
+        start_url: window.location.href,
+        display: "standalone",
+        background_color: "#291249",
+        theme_color: "#291249",
+        icons: [{
+          src: "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIiB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjEyNCIgZmlsbD0iIzI5MTI0OSIvPgogIDwhLS0gSGlsbyBibGFuY28gc3VwZXJpb3IgLS0+CiAgPHBhdGggZD0iTSA1MiAxMDEgUSAyNTYgMTEzIDQ2MCAxMDEiIHN0cm9rZT0iI0ZGRkZGRiIgc3Ryb2tlLXdpZHRoPSI0LjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgZmlsbD0ibm9uZSIvPgoKICA8IS0tIEJhbmRlcmluZXMgZGUgcGFwZWwgcGljYWRvIGZlc3Rpdm8gLS0+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODAsIDEwNSkiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRTYwMDdBIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTUyLCAxMDcpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iI0ZGQkEwOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDIyNCwgMTA4KSI+CiAgICA8cGF0aCBkPSJNIDAgMCBMIDY0IDAgTCA2NCA2NCBMIDUzIDUzIEwgNDIgNjQgTCAzMiA1MiBMIDIyIDY0IEwgMTEgNTMgTCAwIDY0IFoiIGZpbGw9IiMwMEJBNjgiLz4KICAgIDxjaXJjbGUgY3g9IjMyIiBjeT0iMjQiIHI9IjkuNSIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIxNyw0NSAyNSw0NSAyMSwzNyIgZmlsbD0iIzI5MTI0OSIvPgogICAgPHBvbHlnb24gcG9pbnRzPSIzOSw0NSA0Nyw0NSA0MywzNyIgZmlsbD0iIzI5MTI0OSIvPgogIDwvZz4KICA8ZyB0cmFuc2Zvcm09InRyYW5zbGF0ZSgyOTYsIDEwNykiPgogICAgPHBhdGggZD0iTSAwIDAgTCA2NCAwIEwgNjQgNjQgTCA1MyA1MyBMIDQyIDY0IEwgMzIgNTIgTCAyMiA2NCBMIDExIDUzIEwgMCA2NCBaIiBmaWxsPSIjRkY2OTAwIi8+CiAgICA8Y2lyY2xlIGN4PSIzMiIgY3k9IjI0IiByPSI5LjUiIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMTcsNDUgMjUsNDUgMjEsMzciIGZpbGw9IiMyOTEyNDkiLz4KICAgIDxwb2x5Z29uIHBvaW50cz0iMzksNDUgNDcsNDUgNDMsMzciIGZpbGw9IiMyOTEyNDkiLz4KICA8L2c+CiAgPGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMzY4LCAxMDUpIj4KICAgIDxwYXRoIGQ9Ik0gMCAwIEwgNjQgMCBMIDY0IDY0IEwgNTMgNTMgTCA0MiA2NCBMIDMyIDUyIEwgMjIgNjQgTCAxMSA1MyBMIDAgNjQgWiIgZmlsbD0iIzAwQjREOCIvPgogICAgPGNpcmNsZSBjeD0iMzIiIGN5PSIyNCIgcj0iOS41IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjE3LDQ1IDI1LDQ1IDIxLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgICA8cG9seWdvbiBwb2ludHM9IjM5LDQ1IDQ3LDQ1IDQzLDM3IiBmaWxsPSIjMjkxMjQ5Ii8+CiAgPC9nPgoKICA8IS0tIFBpbiBkZSBVYmljYWNpw7NuIE5hcmFuamEgLS0+CiAgPHBhdGggZD0iTSAyNTYgMTk1IAogICAgICAgICAgIEMgMTk4IDE5NSwgMTUyIDI0MSwgMTUyIDI5OSAKICAgICAgICAgICBDIDE1MiAzNTUsIDIzMCA0MzIsIDI1NiA0NTUgCiAgICAgICAgICAgQyAyODIgNDMyLCAzNjAgMzU1LCAzNjAgMjk5IAogICAgICAgICAgIEMgMzYwIDI0MSwgMzE0IDE5NSwgMjU2IDE5NSBaIiAKICAgICAgICBmaWxsPSIjRkY2ODAwIi8+CgogIDwhLS0gTGV0cmEgRCBibGFuY2EgYm9sZCBwcm9wb3JjaW9uYWRhIC0tPgogIDxwYXRoIGQ9Ik0gMjA4IDI0NSAKICAgICAgICAgICBMIDI1NSAyNDUgCiAgICAgICAgICAgQyAyODcgMjQ1LCAzMTggMjY2LCAzMTggMzAwIAogICAgICAgICAgIEMgMzE4IDMzNCwgMjg3IDM1NSwgMjU1IDM1NSAKICAgICAgICAgICBMIDIwOCAzNTUgWiAKICAgICAgICAgICBNIDI0MCAyNzMgCiAgICAgICAgICAgTCAyNDAgMzI3IAogICAgICAgICAgIEwgMjU0IDMyNyAKICAgICAgICAgICBDIDI3MiAzMjcsIDI4NiAzMTcsIDI4NiAzMDAgCiAgICAgICAgICAgQyAyODYgMjgzLCAyNzIgMjczLCAyNTQgMjczIFoiIAogICAgICAgIGZpbGw9IiNGRkZGRkYiLz4KPC9zdmc+",
+          sizes: "192x192",
+          type: "image/svg+xml"
+        }]
+      };
+      const stringManifest = JSON.stringify(manifest);
+      const blob = new Blob([stringManifest], { type: 'application/json' });
+      const manifestURL = URL.createObjectURL(blob);
+      document.querySelector('#pwa-manifest').setAttribute('href', manifestURL);
+    })();
+
+    let deferredPrompt = null;
+    window.addEventListener('beforeinstallprompt', (e) => {
+      e.preventDefault();
+      deferredPrompt = e;
+      document.getElementById('pwaInstallBanner').classList.remove('hidden');
+    });
+
+    document.getElementById('pwaInstallBtn')?.addEventListener('click', async () => {
+      if (deferredPrompt) {
+        deferredPrompt.prompt();
+        const { outcome } = await deferredPrompt.userChoice;
+        deferredPrompt = null;
+        document.getElementById('pwaInstallBanner').classList.add('hidden');
+      }
+    });
+
+    function dismissPwaBanner() {
+      document.getElementById('pwaInstallBanner').classList.add('hidden');
+    }
+
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        const splash = document.getElementById("splashScreen");
+        if (splash) {
+          splash.style.opacity = "0";
+          setTimeout(() => splash.remove(), 700);
+        }
+      }, 700);
+    });
+
+    const INITIAL_TIANGUIS = [
+  {
+    "id": "t-tepito",
+    "name": "Tianguis de Tepito (Barrio Bravo)",
+    "alcaldia": "Cuauhtémoc (CDMX)",
+    "colonia": "Morelos / Tepito",
+    "days": [
+      "Mié",
+      "Jue",
+      "Vie",
+      "Sáb",
+      "Dom",
+      "Lun"
+    ],
+    "openHour": "09:00",
+    "closeHour": "18:00",
+    "hours": "09:00 - 18:00 (Martes descanso)",
+    "lat": 19.4442,
+    "lng": -99.1278,
+    "description": "El tianguis más representativo y extenso de la zona centro. Famoso por tenis de colección, paca, electrónica, ropa urbana y gastronomía de barrio.",
+    "hasToilets": true,
+    "toiletNote": "En pasajes comerciales sobre Eje 1 Norte ($7 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Módulo de Policía CDMX en Aztecas y Eje 1 Norte",
+    "gems": [
+      {
+        "name": "Migas 'La Güera'",
+        "note": "Tradicional caldo de pancita y tuétano",
+        "lat": 19.445,
+        "lng": -99.1284
+      },
+      {
+        "name": "Tacos de Tripa El Chupacabras",
+        "note": "Tripa dorada sobre calle Matamoros",
+        "lat": 19.4448,
+        "lng": -99.127
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Matamoros",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4452,
+            -99.1295
+          ],
+          [
+            19.445,
+            -99.128
+          ],
+          [
+            19.4448,
+            -99.1265
+          ]
+        ]
+      },
+      {
+        "street": "Calle Toltecas",
+        "category": "Zapatos y tenis",
+        "color": "#0284C7",
+        "style": "solid",
+        "coords": [
+          [
+            19.4465,
+            -99.127
+          ],
+          [
+            19.4445,
+            -99.1272
+          ],
+          [
+            19.4428,
+            -99.1273
+          ]
+        ]
+      },
+      {
+        "street": "Calle Florida",
+        "category": "Electrónica y aparatos",
+        "color": "#3B82F6",
+        "style": "solid",
+        "coords": [
+          [
+            19.444,
+            -99.1255
+          ],
+          [
+            19.4441,
+            -99.124
+          ]
+        ]
+      },
+      {
+        "street": "Calle Aztecas",
+        "category": "Verduras y canasta",
+        "color": "#10B981",
+        "style": "solid",
+        "coords": [
+          [
+            19.4445,
+            -99.127
+          ],
+          [
+            19.4435,
+            -99.126
+          ]
+        ]
+      },
+      {
+        "street": "Calle Jesús Carranza",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.4458,
+            -99.1284
+          ],
+          [
+            19.4435,
+            -99.1282
+          ]
+        ]
+      },
+      {
+        "street": "Eje 1 Norte (Metro Tepito)",
+        "category": "Estación de Metro",
+        "color": "#DC2626",
+        "style": "metro",
+        "coords": [
+          [
+            19.4462,
+            -99.126
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Matamoros 42",
+        "lat": 19.4455,
+        "lng": -99.1305,
+        "price": "$30 / hr",
+        "walkingMin": 3
+      }
+    ]
+  },
+  {
+    "id": "t-lagunilla",
+    "name": "Tianguis de Antigüedades La Lagunilla",
+    "alcaldia": "Cuauhtémoc (CDMX)",
+    "colonia": "Morelos / Lagunilla",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "09:00",
+    "closeHour": "18:00",
+    "hours": "09:00 - 18:00",
+    "lat": 19.4422,
+    "lng": -99.135,
+    "description": "El punto de encuentro dominical para amantes del arte, vinilos, ropa retro intervenida, muebles de época y joyería.",
+    "hasToilets": true,
+    "toiletNote": "Baños en el Mercado Público Lagunilla Ropa ($6 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Patrullaje constante en calle Comonfort y Allende",
+    "gems": [
+      {
+        "name": "Antigüedades Don Pepe",
+        "note": "Lámparas art déco y cámaras analógicas",
+        "lat": 19.443,
+        "lng": -99.135
+      },
+      {
+        "name": "Papas Rellenas Bocanegra",
+        "note": "Parada gastronómica clásica de domingo",
+        "lat": 19.4432,
+        "lng": -99.1342
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Comonfort",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.4438,
+            -99.1352
+          ],
+          [
+            19.442,
+            -99.1348
+          ],
+          [
+            19.4405,
+            -99.1345
+          ]
+        ]
+      },
+      {
+        "street": "Calle Jaime Nunó",
+        "category": "Joyería y accesorios",
+        "color": "#EC4899",
+        "style": "solid",
+        "coords": [
+          [
+            19.4425,
+            -99.1362
+          ],
+          [
+            19.4423,
+            -99.1346
+          ],
+          [
+            19.4421,
+            -99.1335
+          ]
+        ]
+      },
+      {
+        "street": "Calle Bocanegra",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.4432,
+            -99.1355
+          ],
+          [
+            19.4431,
+            -99.1338
+          ]
+        ]
+      },
+      {
+        "street": "Metro Lagunilla",
+        "category": "Estación de Metro",
+        "color": "#DC2626",
+        "style": "metro",
+        "coords": [
+          [
+            19.4448,
+            -99.1365
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Pensión Belisario Domínguez",
+        "lat": 19.4398,
+        "lng": -99.1358,
+        "price": "$35 / hr",
+        "walkingMin": 4
+      }
+    ]
+  },
+  {
+    "id": "t-san-felipe",
+    "name": "Tianguis San Felipe de Jesús",
+    "alcaldia": "Gustavo A. Madero (CDMX / Límite Edomex)",
+    "colonia": "San Felipe de Jesús",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "08:00",
+    "closeHour": "18:30",
+    "hours": "08:00 - 18:30",
+    "lat": 19.4975,
+    "lng": -99.0722,
+    "description": "El tianguis más largo de América Latina con más de 7 kilómetros lineales. Herramientas, paca, autopartes, juguetes y antigüedades.",
+    "hasToilets": true,
+    "toiletNote": "Locales y casas particulares con servicio de baño ($5 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Vigilancia de sector Pradera en avenida Villa de Ayala",
+    "gems": [
+      {
+        "name": "Carnitas Don Chava",
+        "note": "Tacos de maciza y chamorro recién salido del cazo",
+        "lat": 19.4972,
+        "lng": -99.073
+      }
+    ],
+    "segments": [
+      {
+        "street": "Av. Villa de Ayala",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.496,
+            -99.081
+          ],
+          [
+            19.4975,
+            -99.0722
+          ],
+          [
+            19.4988,
+            -99.064
+          ]
+        ]
+      },
+      {
+        "street": "Calle León Guzmán",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.499,
+            -99.073
+          ],
+          [
+            19.4965,
+            -99.0725
+          ]
+        ]
+      },
+      {
+        "street": "Calle Periférico Norte",
+        "category": "Videojuegos y juguetes",
+        "color": "#8B5CF6",
+        "style": "solid",
+        "coords": [
+          [
+            19.498,
+            -99.0745
+          ],
+          [
+            19.497,
+            -99.071
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Villa de Ayala",
+        "lat": 19.4962,
+        "lng": -99.083,
+        "price": "$50 día",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-chopo",
+    "name": "Tianguis Cultural del Chopo",
+    "alcaldia": "Cuauhtémoc (CDMX)",
+    "colonia": "Guerrero / Buenavista",
+    "days": [
+      "Sáb"
+    ],
+    "openHour": "10:00",
+    "closeHour": "17:30",
+    "hours": "10:00 - 17:30",
+    "lat": 19.4475,
+    "lng": -99.1518,
+    "description": "Cuna del rock, punk, gótico y contracultura en México. Discos de vinil, casetes, playeras de bandas, parches y libros independientes.",
+    "hasToilets": true,
+    "toiletNote": "En sanitarios de la Biblioteca Vasconcelos o locales contiguos",
+    "hasSecurity": true,
+    "securityNote": "Vigilancia en accesos sobre calle Aldama",
+    "gems": [
+      {
+        "name": "Puesto de Vinilos de Colección",
+        "note": "Ediciones importadas de rock clásico y punk",
+        "lat": 19.4478,
+        "lng": -99.152
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Aldama",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.449,
+            -99.1522
+          ],
+          [
+            19.4475,
+            -99.1518
+          ],
+          [
+            19.446,
+            -99.1514
+          ]
+        ]
+      },
+      {
+        "street": "Acceso Sol y Luna",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4482,
+            -99.1528
+          ],
+          [
+            19.448,
+            -99.151
+          ]
+        ]
+      },
+      {
+        "street": "Metro Buenavista (Línea B)",
+        "category": "Estación de Metro",
+        "color": "#DC2626",
+        "style": "metro",
+        "coords": [
+          [
+            19.4465,
+            -99.153
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Subterráneo Fórum Buenavista",
+        "lat": 19.4492,
+        "lng": -99.1528,
+        "price": "$28 / hr",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-portales",
+    "name": "Tianguis y Mercado de Pulgas Portales",
+    "alcaldia": "Benito Juárez (CDMX)",
+    "colonia": "Portales Oriente",
+    "days": [
+      "Sáb",
+      "Dom"
+    ],
+    "openHour": "09:00",
+    "closeHour": "17:30",
+    "hours": "09:00 - 17:30",
+    "lat": 19.3621,
+    "lng": -99.1415,
+    "description": "Reconocido por marcos de madera, platería, lámparas vintage, libros descatalogados y muebles restaurados.",
+    "hasToilets": true,
+    "toiletNote": "En el mercado anexo de Portales",
+    "hasSecurity": true,
+    "securityNote": "Patrullas de proximidad de Benito Juárez",
+    "gems": [
+      {
+        "name": "Librería de Viejo Libertad",
+        "note": "Primeras ediciones y novelas de colección",
+        "lat": 19.3623,
+        "lng": -99.142
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Libertad",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.363,
+            -99.1435
+          ],
+          [
+            19.3621,
+            -99.1415
+          ],
+          [
+            19.3615,
+            -99.1395
+          ]
+        ]
+      },
+      {
+        "street": "Calle Pirineos",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.364,
+            -99.1412
+          ],
+          [
+            19.3612,
+            -99.1418
+          ]
+        ]
+      },
+      {
+        "street": "Metro Portales (Línea 2)",
+        "category": "Estación de Metro",
+        "color": "#DC2626",
+        "style": "metro",
+        "coords": [
+          [
+            19.361,
+            -99.1425
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Libertad 88",
+        "lat": 19.3626,
+        "lng": -99.143,
+        "price": "$25 / hr",
+        "walkingMin": 1
+      }
+    ]
+  },
+  {
+    "id": "t-sullivan",
+    "name": "Jardín del Arte y Tianguis Sullivan",
+    "alcaldia": "Cuauhtémoc (CDMX)",
+    "colonia": "San Rafael",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "09:30",
+    "closeHour": "17:00",
+    "hours": "09:30 - 17:00",
+    "lat": 19.4345,
+    "lng": -99.1592,
+    "description": "Galería abierta con venta de obra artística directa, combinada con puestos gourmet, quesos y plantas ornamentales.",
+    "hasToilets": true,
+    "toiletNote": "En el estacionamiento del Monumento a la Madre",
+    "hasSecurity": true,
+    "securityNote": "Zona resguardada por Policía Turística",
+    "gems": [
+      {
+        "name": "Pintura y Escultura al Aire Libre",
+        "note": "Artistas plásticos exponiendo sobre el camellón",
+        "lat": 19.4346,
+        "lng": -99.159
+      }
+    ],
+    "segments": [
+      {
+        "street": "Camellón James Sullivan",
+        "category": "Artesanías y arte",
+        "color": "#EA580C",
+        "style": "solid",
+        "coords": [
+          [
+            19.4355,
+            -99.162
+          ],
+          [
+            19.4345,
+            -99.1592
+          ],
+          [
+            19.4335,
+            -99.1565
+          ]
+        ]
+      },
+      {
+        "street": "Banquetón de comida tradicional",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.4353,
+            -99.161
+          ],
+          [
+            19.4341,
+            -99.1575
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Monumento a la Madre",
+        "lat": 19.4332,
+        "lng": -99.1578,
+        "price": "$32 / hr",
+        "walkingMin": 3
+      }
+    ]
+  },
+  {
+    "id": "t-el-oro",
+    "name": "Tianguis El Oro (Condesa / Roma)",
+    "alcaldia": "Cuauhtémoc (CDMX)",
+    "colonia": "Roma Norte",
+    "days": [
+      "Sáb",
+      "Dom"
+    ],
+    "openHour": "09:30",
+    "closeHour": "18:00",
+    "hours": "09:30 - 18:00",
+    "lat": 19.4185,
+    "lng": -99.1678,
+    "description": "Tianguis concurrido con ropa de diseño independiente, accesorios, plantas, postres artesanales y antojitos mexicanos.",
+    "hasToilets": true,
+    "toiletNote": "En cafeterías y plazas sobre avenida Álvaro Obregón",
+    "hasSecurity": true,
+    "securityNote": "Vigilancia constante del sector Roma",
+    "gems": [
+      {
+        "name": "Cochinita Pibil Tradicional El Oro",
+        "note": "Tortas y tacos con cebolla morada y habanero",
+        "lat": 19.4188,
+        "lng": -99.1675
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle El Oro",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4195,
+            -99.1675
+          ],
+          [
+            19.4185,
+            -99.1678
+          ],
+          [
+            19.4175,
+            -99.1682
+          ]
+        ]
+      },
+      {
+        "street": "Cruce Durango y Monterrey",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.419,
+            -99.167
+          ],
+          [
+            19.4182,
+            -99.1685
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Pensión Durango 200",
+        "lat": 19.4192,
+        "lng": -99.1668,
+        "price": "$35 / hr",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-meyehualco",
+    "name": "Tianguis Santa Cruz Meyehualco",
+    "alcaldia": "Iztapalapa (CDMX)",
+    "colonia": "Santa Cruz Meyehualco",
+    "days": [
+      "Mar",
+      "Vie"
+    ],
+    "openHour": "07:30",
+    "closeHour": "18:00",
+    "hours": "07:30 - 18:00",
+    "lat": 19.3475,
+    "lng": -99.0435,
+    "description": "Uno de los centros neurálgicos de paca y ropa usada más grandes del oriente de la capital, calzado deportivo y electrónica.",
+    "hasToilets": true,
+    "toiletNote": "Baños adaptados en locales circundantes ($6 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Operativo vial y vigilancia sobre Calzada Ermita Iztapalapa",
+    "gems": [
+      {
+        "name": "Tacos de Cecina y Barbacoa de Meyehualco",
+        "note": "Puesto gigante en la zona de comida central",
+        "lat": 19.348,
+        "lng": -99.043
+      }
+    ],
+    "segments": [
+      {
+        "street": "Avenida 4 (Paca mayorista)",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.349,
+            -99.0445
+          ],
+          [
+            19.3475,
+            -99.0435
+          ],
+          [
+            19.346,
+            -99.0425
+          ]
+        ]
+      },
+      {
+        "street": "Calle 55 (Electrónica y cháchara)",
+        "category": "Electrónica y aparatos",
+        "color": "#3B82F6",
+        "style": "solid",
+        "coords": [
+          [
+            19.3485,
+            -99.042
+          ],
+          [
+            19.347,
+            -99.044
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Lote Parque Cuitláhuac",
+        "lat": 19.351,
+        "lng": -99.045,
+        "price": "$40 tarifa fija",
+        "walkingMin": 4
+      }
+    ]
+  },
+  {
+    "id": "t-las-torres",
+    "name": "Tianguis Las Torres",
+    "alcaldia": "Iztapalapa (CDMX)",
+    "colonia": "San Lorenzo Tezonco",
+    "days": [
+      "Jue",
+      "Dom"
+    ],
+    "openHour": "08:00",
+    "closeHour": "18:00",
+    "hours": "08:00 - 18:00",
+    "lat": 19.3175,
+    "lng": -99.0685,
+    "description": "Famoso por chácharas, herramientas pesadas, ropa deportiva y juguetes retro a precios accesibles.",
+    "hasToilets": true,
+    "toiletNote": "Sanitarios portátiles y en locales sobre Av. de las Torres",
+    "hasSecurity": true,
+    "securityNote": "Módulo de auxilio vial y vigilancia C5",
+    "gems": [
+      {
+        "name": "Quesadillas gigantes de comal",
+        "note": "Huitlacoche, flor de calabaza y chicharrón",
+        "lat": 19.3178,
+        "lng": -99.068
+      }
+    ],
+    "segments": [
+      {
+        "street": "Av. José Clemente Orozco / Las Torres",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.319,
+            -99.07
+          ],
+          [
+            19.3175,
+            -99.0685
+          ],
+          [
+            19.316,
+            -99.067
+          ]
+        ]
+      },
+      {
+        "street": "Tramo Calzado y Tenis",
+        "category": "Zapatos y tenis",
+        "color": "#0284C7",
+        "style": "solid",
+        "coords": [
+          [
+            19.318,
+            -99.069
+          ],
+          [
+            19.317,
+            -99.0675
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Periférico Oriente",
+        "lat": 19.3165,
+        "lng": -99.0705,
+        "price": "$30 día",
+        "walkingMin": 3
+      }
+    ]
+  },
+  {
+    "id": "t-mixcoac",
+    "name": "Tianguis de Mixcoac",
+    "alcaldia": "Benito Juárez (CDMX)",
+    "colonia": "Mixcoac",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "08:30",
+    "closeHour": "17:30",
+    "hours": "08:30 - 17:30",
+    "lat": 19.3755,
+    "lng": -99.187,
+    "description": "Tianguis tradicional de productos frescos, abarrotes, ropa informal y comida del mar.",
+    "hasToilets": true,
+    "toiletNote": "En el Mercado Municipal de Mixcoac anexo",
+    "hasSecurity": true,
+    "securityNote": "Policía auxiliar en cruces con Revolución",
+    "gems": [
+      {
+        "name": "Mariscos y Caldos de Camarón Mixcoac",
+        "note": "Empanadas de camarón y cócteles frescos",
+        "lat": 19.3758,
+        "lng": -99.1868
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Molinos",
+        "category": "Verduras y canasta",
+        "color": "#10B981",
+        "style": "solid",
+        "coords": [
+          [
+            19.3765,
+            -99.188
+          ],
+          [
+            19.3755,
+            -99.187
+          ],
+          [
+            19.3745,
+            -99.186
+          ]
+        ]
+      },
+      {
+        "street": "Calle Andrea del Sarto",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.376,
+            -99.1875
+          ],
+          [
+            19.375,
+            -99.1865
+          ]
+        ]
+      },
+      {
+        "street": "Metro Mixcoac (Línea 7 / 12)",
+        "category": "Estación de Metro",
+        "color": "#DC2626",
+        "style": "metro",
+        "coords": [
+          [
+            19.377,
+            -99.1878
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Mercado Mixcoac",
+        "lat": 19.375,
+        "lng": -99.186,
+        "price": "$25 / hr",
+        "walkingMin": 1
+      }
+    ]
+  },
+  {
+    "id": "t-neza-san-juan",
+    "name": "Tianguis de San Juan (Nezahualcóyotl)",
+    "alcaldia": "Nezahualcóyotl (Edomex)",
+    "colonia": "Juárez Pantitlán / Las Águilas",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "08:00",
+    "closeHour": "18:30",
+    "hours": "08:00 - 18:30",
+    "lat": 19.408,
+    "lng": -99.049,
+    "description": "Uno de los tianguis más representativos y concurridos del Estado de México. Extensa oferta de herramientas, calzado, electrónica, ropa y refacciones.",
+    "hasToilets": true,
+    "toiletNote": "Sanitarios en negocios particulares a lo largo de la avenida ($5 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Patrullaje de la Policía Municipal de Nezahualcóyotl",
+    "gems": [
+      {
+        "name": "Barbacoa El Güero de Neza",
+        "note": "Consomé caliente y tacos de borrego en penca",
+        "lat": 19.4085,
+        "lng": -99.0492
+      }
+    ],
+    "segments": [
+      {
+        "street": "Avenida Texcoco (Límite CDMX - Neza)",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4095,
+            -99.052
+          ],
+          [
+            19.408,
+            -99.049
+          ],
+          [
+            19.4065,
+            -99.046
+          ]
+        ]
+      },
+      {
+        "street": "Calle 7 y Av. John F. Kennedy",
+        "category": "Chácharas y vintage",
+        "color": "#D97706",
+        "style": "solid",
+        "coords": [
+          [
+            19.409,
+            -99.0505
+          ],
+          [
+            19.4075,
+            -99.0475
+          ]
+        ]
+      },
+      {
+        "street": "Calle 9 (Herramientas y refacciones)",
+        "category": "Electrónica y aparatos",
+        "color": "#3B82F6",
+        "style": "solid",
+        "coords": [
+          [
+            19.4082,
+            -99.0498
+          ],
+          [
+            19.407,
+            -99.047
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Pensión Av. Texcoco 120",
+        "lat": 19.409,
+        "lng": -99.0515,
+        "price": "$30 tiempo libre",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-ecatepec-palomas",
+    "name": "Tianguis de Las Palomas (Ecatepec)",
+    "alcaldia": "Ecatepec de Morelos (Edomex)",
+    "colonia": "19 de Septiembre / Las Palomas",
+    "days": [
+      "Dom",
+      "Mié"
+    ],
+    "openHour": "08:00",
+    "closeHour": "17:30",
+    "hours": "08:00 - 17:30",
+    "lat": 19.585,
+    "lng": -99.032,
+    "description": "Punto de abastecimiento clave en Ecatepec con venta de ropa de paca, frutas frescas, calzado, comida corrida y artículos para el hogar.",
+    "hasToilets": true,
+    "toiletNote": "Sanitarios disponibles en locales comerciales",
+    "hasSecurity": true,
+    "securityNote": "Vigilancia de cuadrante de la Policía de Ecatepec",
+    "gems": [
+      {
+        "name": "Mixiotes de Carnero Las Palomas",
+        "note": "Mixiotes con nopales y tortillas hechas a mano",
+        "lat": 19.5855,
+        "lng": -99.0315
+      }
+    ],
+    "segments": [
+      {
+        "street": "Av. Central Carlos Hank González (Lateral)",
+        "category": "Verduras y canasta",
+        "color": "#10B981",
+        "style": "solid",
+        "coords": [
+          [
+            19.5865,
+            -99.0335
+          ],
+          [
+            19.585,
+            -99.032
+          ],
+          [
+            19.5835,
+            -99.0305
+          ]
+        ]
+      },
+      {
+        "street": "Calle Alondras",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.5858,
+            -99.0325
+          ],
+          [
+            19.5845,
+            -99.031
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Lote Balcones Ecatepec",
+        "lat": 19.584,
+        "lng": -99.033,
+        "price": "$25 / hr",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-naucalpan-san-bartolo",
+    "name": "Tianguis de San Bartolo (Naucalpan)",
+    "alcaldia": "Naucalpan de Juárez (Edomex)",
+    "colonia": "San Bartolo Centro",
+    "days": [
+      "Dom",
+      "Mié"
+    ],
+    "openHour": "08:30",
+    "closeHour": "18:00",
+    "hours": "08:30 - 18:00",
+    "lat": 19.474,
+    "lng": -99.2365,
+    "description": "El corazón comercial de Naucalpan centro: ropa, calzado, telefonía, telas, antojitos y canasta básica.",
+    "hasToilets": true,
+    "toiletNote": "En el Mercado Municipal de San Bartolo",
+    "hasSecurity": true,
+    "securityNote": "Presencia policial en la explanada municipal contigua",
+    "gems": [
+      {
+        "name": "Tlacoyos de Frijol y Requesón",
+        "note": "Preparados al comal de barro con salsa verde martajada",
+        "lat": 19.4745,
+        "lng": -99.236
+      }
+    ],
+    "segments": [
+      {
+        "street": "Av. 16 de Septiembre",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4755,
+            -99.2375
+          ],
+          [
+            19.474,
+            -99.2365
+          ],
+          [
+            19.4725,
+            -99.2355
+          ]
+        ]
+      },
+      {
+        "street": "Calle Estacas",
+        "category": "Zapatos y tenis",
+        "color": "#0284C7",
+        "style": "solid",
+        "coords": [
+          [
+            19.4748,
+            -99.237
+          ],
+          [
+            19.4735,
+            -99.236
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Plaza Naucalpan",
+        "lat": 19.473,
+        "lng": -99.238,
+        "price": "$25 / hr",
+        "walkingMin": 3
+      }
+    ]
+  },
+  {
+    "id": "t-tlalnepantla-centro",
+    "name": "Tianguis de Tlalnepantla Centro",
+    "alcaldia": "Tlalnepantla de Baz (Edomex)",
+    "colonia": "Tlalnepantla Centro",
+    "days": [
+      "Dom"
+    ],
+    "openHour": "08:30",
+    "closeHour": "17:30",
+    "hours": "08:30 - 17:30",
+    "lat": 19.5395,
+    "lng": -99.1945,
+    "description": "Comercio dominical clásico del norte del valle: artículos del hogar, ropa, calzado, electrónica, plantas y comida típica.",
+    "hasToilets": true,
+    "toiletNote": "En sanitarios públicos de la Plaza Cívica",
+    "hasSecurity": true,
+    "securityNote": "Vigilancia de la Dirección de Seguridad Pública de Tlalnepantla",
+    "gems": [
+      {
+        "name": "Carnitas y Chicharrón Prensado",
+        "note": "Tacos con tortillas recién hechas y salsa de habanero",
+        "lat": 19.5398,
+        "lng": -99.194
+      }
+    ],
+    "segments": [
+      {
+        "street": "Calle Riva Palacio",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.5405,
+            -99.1955
+          ],
+          [
+            19.5395,
+            -99.1945
+          ],
+          [
+            19.5385,
+            -99.1935
+          ]
+        ]
+      },
+      {
+        "street": "Calle Vallarta",
+        "category": "Comida y garnachas",
+        "color": "#F59E0B",
+        "style": "solid",
+        "coords": [
+          [
+            19.54,
+            -99.195
+          ],
+          [
+            19.539,
+            -99.194
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Estacionamiento Hidalgo Subterráneo",
+        "lat": 19.5388,
+        "lng": -99.1952,
+        "price": "$24 / hr",
+        "walkingMin": 2
+      }
+    ]
+  },
+  {
+    "id": "t-chimalhuacan-arcos",
+    "name": "Tianguis de Los Arcos (Chimalhuacán)",
+    "alcaldia": "Chimalhuacán (Edomex)",
+    "colonia": "Vidrieros / Los Arcos",
+    "days": [
+      "Sáb",
+      "Dom"
+    ],
+    "openHour": "08:00",
+    "closeHour": "18:00",
+    "hours": "08:00 - 18:00",
+    "lat": 19.423,
+    "lng": -98.986,
+    "description": "Gran centro de abastecimiento popular en Chimalhuacán: ropa nacional e importada, calzado, herramientas y verduras de agricultores locales.",
+    "hasToilets": true,
+    "toiletNote": "Casas particulares adaptadas para servicio sanitario ($5 pesos)",
+    "hasSecurity": true,
+    "securityNote": "Policía de Chimalhuacán en cruce con Av. Bordo de Xochiaca",
+    "gems": [
+      {
+        "name": "Tacos de Guisado Doña Mary",
+        "note": "Mole verde, rajas con crema y chicharrón en salsa roja",
+        "lat": 19.4235,
+        "lng": -98.9855
+      }
+    ],
+    "segments": [
+      {
+        "street": "Av. del Peñón",
+        "category": "Verduras y canasta",
+        "color": "#10B981",
+        "style": "solid",
+        "coords": [
+          [
+            19.4245,
+            -98.9875
+          ],
+          [
+            19.423,
+            -98.986
+          ],
+          [
+            19.4215,
+            -98.9845
+          ]
+        ]
+      },
+      {
+        "street": "Calle Los Arcos",
+        "category": "Ropa y paca",
+        "color": "#E11D48",
+        "style": "solid",
+        "coords": [
+          [
+            19.4238,
+            -98.9868
+          ],
+          [
+            19.4222,
+            -98.9852
+          ]
+        ]
+      }
+    ],
+    "parkings": [
+      {
+        "name": "Lote Particular Bordo",
+        "lat": 19.422,
+        "lng": -98.987,
+        "price": "$30 día",
+        "walkingMin": 3
+      }
+    ]
+  }
+];
+
+    // ==========================================
+    // UTILIDADES
+    // ==========================================
+    // Escapa texto antes de meterlo en innerHTML / popups (evita que un nombre con < > " ' rompa la página o inyecte código)
+    function esc(v) {
+      return String(v ?? "").replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+    }
+    // IDs solo con caracteres seguros (se usan dentro de onclick="...")
+    function safeId(id, fallback) {
+      const clean = String(id || "").replace(/[^\w-]/g, "");
+      return clean || fallback || ("t-" + Date.now() + "-" + Math.random().toString(36).slice(2, 7));
+    }
+    // Día y hora reales de la CDMX, sin importar la zona horaria del teléfono
+    const DAYS_MAP = ["Dom", "Lun", "Mar", "Mié", "Jue", "Vie", "Sáb"];
+    function getCdmxNow() {
+      try {
+        const parts = new Intl.DateTimeFormat("en-US", { timeZone: "America/Mexico_City", weekday: "short", hour: "2-digit", minute: "2-digit", hourCycle: "h23" }).formatToParts(new Date());
+        const get = (type) => parts.find(p => p.type === type).value;
+        const wd = { Sun:0, Mon:1, Tue:2, Wed:3, Thu:4, Fri:5, Sat:6 }[get("weekday")];
+        return { day: DAYS_MAP[wd], minutes: parseInt(get("hour"), 10) * 60 + parseInt(get("minute"), 10) };
+      } catch (e) {
+        const n = new Date();
+        return { day: DAYS_MAP[n.getDay()], minutes: n.getHours() * 60 + n.getMinutes() };
+      }
+    }
+    let toastTimer = null;
+    function showToast(html, ms = 3000) {
+      const el = document.getElementById("toast");
+      if (!el) return;
+      el.innerHTML = html;
+      el.classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+      clearTimeout(toastTimer);
+      if (ms) toastTimer = setTimeout(() => el.classList.add("hidden"), ms);
+    }
+    function hideToast() { document.getElementById("toast")?.classList.add("hidden"); }
+    function debounce(fn, ms) { let t; return (...a) => { clearTimeout(t); t = setTimeout(() => fn(...a), ms); }; }
+    function normalizeTianguis(t, i) {
+      return { segments: [], parkings: [], gems: [], days: [], alcaldia: "", colonia: "", ...t,
+        id: safeId(t.id, "import-" + Date.now() + "-" + i) };
+    }
+
+    // Hoja de cálculo de Google (Apps Script): catálogo compartido y un solo administrador.
+    // Pega aquí la URL de la aplicación web (termina en /exec). Vacía = solo datos locales.
+    const SHEETS_URL = "";
+    let adminKey = null;
+    let cloudCatalogLoaded = false;
+    let cloudHadDocuments = false;
+    let isApplyingCloudData = false;
+    let cloudSyncTimer = null;
+    let cloudSyncInProgress = false;
+    let cloudSyncPending = false;
+    let lastCloudFetch = 0;
+
+    let allTianguis = [];
+    let userFavorites = [];
+    let selectedTianguisId = null;
+    let selectedDayFilter = "ALL";
+    let selectedCategoryFilter = "ALL";
+    let showOnlyFavorites = false;
+    let showParkings = true;
+    let showTransit = true;
+    let isDarkMode = false;
+    let isPickingCoords = false;
+    let userCoords = null;
+    let isUserPreviewMode = false;
+
+    let isDrawingSegment = false;
+    let editingSegmentTianguisId = null;
+    let activeDrawingCoords = [];
+    let tempDrawingPolyline = null;
+    let tempDrawingMarkers = [];
+    let isMovingSegment = false;
+    let activeMovingSegmentIdx = null;
+    let movingSegmentOriginalCoords = null;
+
+    let map = null;
+    let markersLayer = null;
+    let polylinesLayer = null;
+    let parkingsLayer = null;
+    let transitLayer = null;
+    let gemsLayer = null;
+    let segmentHandlesLayer = null;
+    let routeLayer = null;
+    let tempPickMarker = null;
+
+    window.addEventListener("DOMContentLoaded", () => {
+      lucide.createIcons();
+      loadStoredData();
+      initMap();
+      renderAllOnMap();
+      renderListView();
+      setupSearchListener();
+      updateFavoritesBadge();
+      setBottomNavActive("map");
+      initDarkMode();
+      openFromHash();
+      initSheetsCloud();
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") { if (isMovingSegment) cancelMovingSegment(); else { closeAdminModal(); toggleLegend(false); closeMoreMenu(); } }
+      });
+    });
+
+    function isCurrentUserAdmin() { return !!adminKey; }
+
+    function updateCloudStatus(message, isError = false) {
+      const el = document.getElementById("cloudSyncStatus");
+      if (el) {
+        el.textContent = message;
+        el.classList.toggle("text-red-600", !!isError);
+        el.classList.toggle("dark:text-red-400", !!isError);
+      }
+    }
+
+    async function sheetsRequest(body) {
+      if (!SHEETS_URL) throw new Error("Falta configurar SHEETS_URL con la URL de tu hoja.");
+      let res;
+      try {
+        res = body
+          ? await fetch(SHEETS_URL, { method: "POST", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(body) })
+          : await fetch(SHEETS_URL + (SHEETS_URL.includes("?") ? "&" : "?") + "t=" + Date.now(), { cache: "no-store" });
+      } catch (e) {
+        throw new Error("No hay conexión con la hoja. Revisa Internet.");
+      }
+      let data;
+      try { data = await res.json(); }
+      catch (e) { throw new Error("La hoja no respondió con datos. Revisa que la implementación sea pública (Cualquier usuario)."); }
+      if (!data.ok) throw new Error(data.error || "Error desconocido de la hoja");
+      return data;
+    }
+
+    function setAdminKey(key) {
+      adminKey = key;
+      try { key ? sessionStorage.setItem("tianguis_admin_key", key) : sessionStorage.removeItem("tianguis_admin_key"); } catch (e) {}
+    }
+
+    async function testSheetConnection() {
+      updateCloudStatus("Probando conexión con la hoja…");
+      try {
+        const data = await sheetsRequest();
+        if (adminKey) await sheetsRequest({ accion: "login", clave: adminKey });
+        updateCloudStatus(`Conexión correcta. La hoja tiene ${data.items.length} tianguis.${adminKey ? " Clave de administrador verificada." : ""}`);
+      } catch (error) {
+        updateCloudStatus(error.message, true);
+      }
+    }
+
+    async function initSheetsCloud() {
+      try { adminKey = sessionStorage.getItem("tianguis_admin_key"); } catch (e) { adminKey = null; }
+      document.addEventListener("visibilitychange", () => {
+        if (!document.hidden && Date.now() - lastCloudFetch > 60000) loadCloudCatalog();
+      });
+      if (!SHEETS_URL) {
+        updateCloudStatus("Sin hoja configurada: la aplicación usa los datos guardados en este dispositivo.", true);
+        return;
+      }
+      await loadCloudCatalog();
+    }
+
+    async function loadCloudCatalog() {
+      if (cloudSyncInProgress || cloudSyncPending) return;
+      lastCloudFetch = Date.now();
+      try {
+        const data = await sheetsRequest();
+        cloudCatalogLoaded = true;
+        if (!data.items.length) {
+          updateCloudStatus(isCurrentUserAdmin()
+            ? "La hoja está vacía. Sube el catálogo local para iniciar la base compartida."
+            : "Aún no hay catálogo publicado en la hoja; se muestran los datos de muestra.");
+          return;
+        }
+        cloudHadDocuments = true;
+        const remoteCatalog = data.items.map((item, i) => normalizeTianguis(item, i));
+        isApplyingCloudData = true;
+        try {
+          allTianguis = remoteCatalog;
+          saveDataLocally();
+        } finally {
+          isApplyingCloudData = false;
+        }
+        renderAllOnMap();
+        renderListView();
+        if (selectedTianguisId && allTianguis.some(t => t.id === selectedTianguisId)) selectTianguis(selectedTianguisId);
+        const adminForm = document.getElementById("adminFormView");
+        if (adminForm && !adminForm.classList.contains("hidden")) updateAdminManageList();
+        updateCloudStatus(`Catálogo de la hoja sincronizado: ${remoteCatalog.length} tianguis.`);
+      } catch (error) {
+        console.error("Error leyendo la hoja:", error);
+        updateCloudStatus(error.message + " Se usan los datos guardados en este dispositivo.", true);
+      }
+    }
+
+    function scheduleCloudSync() {
+      if (isApplyingCloudData || !cloudCatalogLoaded || !SHEETS_URL || !isCurrentUserAdmin()) return;
+      updateCloudStatus("Guardado en este dispositivo. Sincronizando cambios…");
+      clearTimeout(cloudSyncTimer);
+      cloudSyncTimer = setTimeout(() => syncAllTianguisToCloud(), 900);
+    }
+
+    async function syncAllTianguisToCloud() {
+      if (!SHEETS_URL || !isCurrentUserAdmin()) {
+        updateCloudStatus("Inicia sesión como administrador para publicar cambios.", true);
+        return;
+      }
+      if (cloudSyncInProgress) { cloudSyncPending = true; return; }
+      cloudSyncInProgress = true;
+      try {
+        updateCloudStatus("Guardando tianguis, calles y joyitas en la hoja…");
+        const items = JSON.parse(JSON.stringify(allTianguis, (k, v) => k === "distanceKm" ? undefined : v));
+        const data = await sheetsRequest({ accion: "guardar", clave: adminKey, items });
+        cloudHadDocuments = allTianguis.length > 0;
+        cloudCatalogLoaded = true;
+        updateCloudStatus(`Sincronización completada: ${data.total} tianguis en la hoja.`);
+      } catch (error) {
+        console.error("Error guardando en la hoja:", error);
+        if (/clave/i.test(error.message)) setAdminKey(null);
+        updateCloudStatus(error.message, true);
+        showToast("⚠️ Los cambios siguen guardados en este dispositivo, pero no llegaron a la hoja.", 5000);
+      } finally {
+        cloudSyncInProgress = false;
+        if (cloudSyncPending) {
+          cloudSyncPending = false;
+          clearTimeout(cloudSyncTimer);
+          cloudSyncTimer = setTimeout(() => syncAllTianguisToCloud(), 500);
+        }
+      }
+    }
+
+    async function uploadLocalCatalogToCloud() {
+      if (!isCurrentUserAdmin()) return alert("Primero inicia sesión como administrador.");
+      if (!confirm(`Se guardarán ${allTianguis.length} tianguis, con sus calles, rutas y joyitas. La hoja se reemplazará con los datos de este dispositivo (la versión anterior queda en la pestaña "respaldo"). ¿Continuar?`)) return;
+      cloudCatalogLoaded = true;
+      await syncAllTianguisToCloud();
+    }
+
+    async function signInAdmin() {
+      const key = document.getElementById("adminPasswordInput").value;
+      const errorEl = document.getElementById("adminAuthError");
+      if (errorEl) { errorEl.textContent = ""; errorEl.classList.add("hidden"); }
+      if (!key) {
+        if (errorEl) { errorEl.textContent = "Escribe la clave de administrador."; errorEl.classList.remove("hidden"); }
+        return;
+      }
+      try {
+        await sheetsRequest({ accion: "login", clave: key });
+        setAdminKey(key);
+        document.getElementById("adminPasswordInput").value = "";
+        document.getElementById("adminPinView").classList.add("hidden");
+        document.getElementById("adminFormView").classList.remove("hidden");
+        updateAdminManageList();
+        updateCloudStatus("Sesión de administrador iniciada.");
+        lucide.createIcons();
+      } catch (error) {
+        if (errorEl) { errorEl.textContent = error.message; errorEl.classList.remove("hidden"); }
+      }
+    }
+
+    function signOutAdmin() {
+      setAdminKey(null);
+      document.getElementById("adminFormView").classList.add("hidden");
+      document.getElementById("adminPinView").classList.remove("hidden");
+      updateCloudStatus("Sesión cerrada. El catálogo continúa disponible en modo lectura.");
+      showToast("Sesión de administrador cerrada.", 2500);
+    }
+
+    function openFromHash() {
+      const m = location.hash.match(/^#t=([\w-]+)/);
+      if (m && allTianguis.some(t => t.id === m[1])) selectTianguis(m[1]);
+    }
+
+    function loadStoredData() {
+      const stored = localStorage.getItem("cdmx_tianguis_db");
+      if (stored) {
+        try { 
+          const parsed = JSON.parse(stored);
+          if (!Array.isArray(parsed)) throw new Error("formato");
+          // Conservar lo guardado y sumar solo los tianguis precargados nuevos (que no se hayan borrado a propósito)
+          let deleted = [];
+          try { deleted = JSON.parse(localStorage.getItem("cdmx_tianguis_deleted") || "[]"); } catch (e2) {}
+          allTianguis = parsed.map(normalizeTianguis);
+          const ids = new Set(allTianguis.map(t => t.id));
+          INITIAL_TIANGUIS.forEach(t => { if (!ids.has(t.id) && !deleted.includes(t.id)) allTianguis.push(structuredClone(t)); });
+          saveDataLocally();
+        } catch (e) { 
+          allTianguis = structuredClone(INITIAL_TIANGUIS); 
+        }
+      } else {
+        allTianguis = structuredClone(INITIAL_TIANGUIS);
+        saveDataLocally();
+      }
+
+      const favs = localStorage.getItem("cdmx_tianguis_favs");
+      if (favs) {
+        try { userFavorites = JSON.parse(favs); } catch (e) { userFavorites = []; }
+      }
+    }
+
+    function saveDataLocally() {
+      // distanceKm depende de dónde estés: no se guarda.
+      try { localStorage.setItem("cdmx_tianguis_db", JSON.stringify(allTianguis, (k, v) => k === "distanceKm" ? undefined : v)); }
+      catch (e) { alert("No se pudo guardar (almacenamiento lleno o bloqueado). Descarga un respaldo JSON."); }
+      // Los cambios administrativos se replican a la hoja; favoritos y preferencias siguen siendo locales.
+      scheduleCloudSync();
+    }
+
+    function saveFavoritesLocally() {
+      localStorage.setItem("cdmx_tianguis_favs", JSON.stringify(userFavorites));
+      updateFavoritesBadge();
+    }
+
+    function toggleFavorite(id, event) {
+      if (event) event.stopPropagation();
+      const idx = userFavorites.indexOf(id);
+      if (idx > -1) {
+        userFavorites.splice(idx, 1);
+      } else {
+        userFavorites.push(id);
+      }
+      saveFavoritesLocally();
+      renderListView();
+      if (selectedTianguisId === id) selectTianguis(id);
+    }
+
+    function updateFavoritesBadge() {
+      ["favCountBadge", "favCountBadgeNav"].forEach(id => {
+        const badge = document.getElementById(id);
+        if (!badge) return;
+        if (userFavorites.length > 0) {
+          badge.textContent = userFavorites.length;
+          badge.classList.remove("hidden");
+        } else {
+          badge.classList.add("hidden");
+        }
+      });
+    }
+
+    function setBottomNavActive(section) {
+      document.querySelectorAll(".bottom-nav-btn").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.nav === section);
+      });
+      const moreBtn = document.querySelector('[data-nav="more"]');
+      if (moreBtn) moreBtn.setAttribute("aria-expanded", String(section === "more"));
+    }
+
+    function closeMoreMenu() {
+      const panel = document.getElementById("moreMenuPanel");
+      if (panel) panel.classList.add("hidden");
+      const moreBtn = document.querySelector('[data-nav="more"]');
+      if (moreBtn) moreBtn.setAttribute("aria-expanded", "false");
+      if (window.innerWidth < 768 && document.querySelector('[data-nav="more"]')?.classList.contains("active")) {
+        setBottomNavActive(showOnlyFavorites ? "favorites" : "map");
+      }
+    }
+
+    function handleBottomNav(action) {
+      const panel = document.getElementById("moreMenuPanel");
+      if (action === "more") {
+        panel?.classList.toggle("hidden");
+        setBottomNavActive(panel && !panel.classList.contains("hidden") ? "more" : (showOnlyFavorites ? "favorites" : "map"));
+        lucide.createIcons();
+        return;
+      }
+      closeMoreMenu();
+      if (action === "map") {
+        if (selectedTianguisId) backToList();
+        if (showOnlyFavorites) toggleFavoritesFilter();
+        setBottomNavActive("map");
+        collapseSheet();
+      } else if (action === "search") {
+        if (selectedTianguisId) backToList();
+        setBottomNavActive("search");
+        expandSheet();
+        setTimeout(() => document.getElementById("searchInput")?.focus(), 80);
+      } else if (action === "favorites") {
+        if (selectedTianguisId) backToList();
+        if (!showOnlyFavorites) toggleFavoritesFilter();
+        setBottomNavActive(showOnlyFavorites ? "favorites" : "map");
+        expandSheet();
+      } else if (action === "nearby") {
+        if (selectedTianguisId) backToList();
+        setBottomNavActive("nearby");
+        expandSheet();
+        getUserLocation();
+      }
+    }
+
+    function handleMoreAction(action) {
+      closeMoreMenu();
+      if (action === "parking") toggleParkingLayer();
+      else if (action === "transit") toggleTransitLayer();
+      else if (action === "categories") toggleLegend(true);
+      else if (action === "theme") toggleDarkMode();
+      else if (action === "admin") openAdminModal();
+    }
+
+    function toggleFavoritesFilter() {
+      showOnlyFavorites = !showOnlyFavorites;
+      const btn = document.getElementById("toggleFavoritesFilterBtn");
+      if (showOnlyFavorites) {
+        btn.classList.add("bg-rose-50", "border-rose-400", "dark:bg-rose-950");
+      } else {
+        btn.classList.remove("bg-rose-50", "border-rose-400", "dark:bg-rose-950");
+      }
+      renderAllOnMap();
+      renderListView();
+      if (window.innerWidth < 768) setBottomNavActive(showOnlyFavorites ? "favorites" : "map");
+    }
+
+    // ==========================================
+    // SEMÁFORO DE HORARIO EN VIVO
+    // ==========================================
+    function getLiveStatus(tianguis) {
+      const now = getCdmxNow();
+      const today = now.day;
+
+      if (!(tianguis.days || []).includes(today)) {
+        return { status: "closed_today", text: "Cerrado hoy", color: "bg-slate-200 text-slate-700 dark:bg-slate-800 dark:text-slate-400", dot: "bg-slate-400" };
+      }
+
+      // Parsear horas
+      const parseTimeToMinutes = (tStr) => {
+        if (!tStr) return null;
+        const parts = tStr.split(":");
+        return parseInt(parts[0], 10) * 60 + parseInt(parts[1] || "0", 10);
+      };
+
+      const openMin = parseTimeToMinutes(tianguis.openHour || "08:30");
+      const closeMin = parseTimeToMinutes(tianguis.closeHour || "17:30");
+      const currentMin = now.minutes;
+
+      if (currentMin < openMin) {
+        return { status: "opens_later", text: `Abre a las ${tianguis.openHour || '09:00'}`, color: "bg-blue-100 text-blue-800 dark:bg-blue-950 dark:text-blue-300", dot: "bg-blue-500" };
+      } else if (currentMin >= openMin && currentMin < (closeMin - 60)) {
+        return { status: "open", text: "Abierto ahora", color: "bg-emerald-100 text-emerald-800 dark:bg-emerald-950 dark:text-emerald-300", dot: "bg-emerald-500 animate-pulse" };
+      } else if (currentMin >= (closeMin - 60) && currentMin <= closeMin) {
+        return { status: "closing_soon", text: "Cierra pronto / Retirando", color: "bg-amber-100 text-amber-800 dark:bg-amber-950 dark:text-amber-300", dot: "bg-amber-500 animate-bounce" };
+      } else {
+        return { status: "closed_now", text: "Ya cerró por hoy", color: "bg-rose-100 text-rose-800 dark:bg-rose-950 dark:text-rose-300", dot: "bg-rose-500" };
+      }
+    }
+
+    // ==========================================
+    // EXPORTACIÓN / IMPORTACIÓN CSV (EXCEL / SHEETS)
+    // ==========================================
+    function exportToCSV() {
+      let csvContent = "ID,Nombre,Alcaldia,Colonia,Dias,Horario_Inicio,Horario_Retiro,Latitud,Longitud,Banios,Vigilancia\n";
+      allTianguis.forEach(t => {
+        const days = (t.days || []).join("|");
+        const row = [
+          `"${t.id}"`,
+          `"${(t.name || '').replace(/"/g, '""')}"`,
+          `"${(t.alcaldia || '').replace(/"/g, '""')}"`,
+          `"${(t.colonia || '').replace(/"/g, '""')}"`,
+          `"${days}"`,
+          `"${esc(t.openHour || '09:00')}"`,
+          `"${esc(t.closeHour || '18:00')}"`,
+          t.lat,
+          t.lng,
+          t.hasToilets ? "SI" : "NO",
+          t.hasSecurity ? "SI" : "NO"
+        ].join(",");
+        csvContent += row + "\n";
+      });
+
+      const blob = new Blob(["\uFEFF" + csvContent], { type: "text/csv;charset=utf-8;" });
+      const url = URL.createObjectURL(blob);
+      const link = document.createElement("a");
+      link.setAttribute("href", url);
+      link.setAttribute("download", `tianguis_cdmx_excel_${new Date().toISOString().slice(0,10)}.csv`);
+      document.body.appendChild(link);
+      link.click();
+      link.remove();
+    }
+
+    function importFromCSV(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        const lines = e.target.result.split(/\r\n|\n/);
+        if (lines.length < 2) return alert("El archivo CSV está vacío.");
+
+        let importedCount = 0;
+        for (let i = 1; i < lines.length; i++) {
+          const line = lines[i].trim();
+          if (!line) continue;
+          const cols = line.split(/,(?=(?:(?:[^"]*"){2})*[^"]*$)/).map(v => v.replace(/^"|"$/g, '').trim());
+          if (cols.length >= 8) {
+            const id = safeId(cols[0], "import-" + Date.now() + "-" + i);
+            const name = cols[1];
+            const alcaldia = cols[2];
+            const colonia = cols[3];
+            const days = (cols[4] || "Dom").split("|");
+            const openHour = cols[5] || "09:00";
+            const closeHour = cols[6] || "18:00";
+            const lat = parseFloat(cols[7]);
+            const lng = parseFloat(cols[8]);
+            const hasToilets = (cols[9] || "SI").toUpperCase() === "SI";
+            const hasSecurity = (cols[10] || "SI").toUpperCase() === "SI";
+
+            if (name && !isNaN(lat) && !isNaN(lng)) {
+              const existingIdx = allTianguis.findIndex(t => t.id === id);
+              const tianguisObj = {
+                id, name, alcaldia, colonia, days, openHour, closeHour,
+                hours: `${openHour} - ${closeHour}`, lat, lng,
+                hasToilets, hasSecurity
+              };
+              if (existingIdx > -1) {
+                // Mantiene calles, joyas, estacionamientos y descripción ya capturados
+                allTianguis[existingIdx] = { ...allTianguis[existingIdx], ...tianguisObj };
+              } else {
+                allTianguis.push({ ...tianguisObj, segments: [], parkings: [], gems: [] });
+              }
+              importedCount++;
+            }
+          }
+        }
+        saveDataLocally();
+        renderAllOnMap();
+        renderListView();
+        updateAdminManageList();
+        alert(`¡Se procesaron ${importedCount} tianguis desde el archivo CSV con éxito!`);
+      };
+      reader.readAsText(file);
+      event.target.value = ""; // permite volver a elegir el mismo archivo
+    }
+
+    function downloadDatabaseBackup() {
+      const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(allTianguis, null, 2));
+      const downloadAnchor = document.createElement('a');
+      downloadAnchor.setAttribute("href", dataStr);
+      downloadAnchor.setAttribute("download", `tianguis_cdmx_backup_${new Date().toISOString().slice(0,10)}.json`);
+      document.body.appendChild(downloadAnchor);
+      downloadAnchor.click();
+      downloadAnchor.remove();
+    }
+
+    function restoreDatabaseBackup(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function(e) {
+        try {
+          const parsed = JSON.parse(e.target.result);
+          if (Array.isArray(parsed)) {
+            if (!confirm(`Se reemplazarán los ${allTianguis.length} tianguis actuales por ${parsed.length} del archivo. ¿Continuar?`)) return;
+            allTianguis = parsed.map(normalizeTianguis);
+            saveDataLocally();
+            renderAllOnMap();
+            renderListView();
+            updateAdminManageList();
+            alert("¡Base de datos restaurada exitosamente!");
+          } else {
+            alert("El archivo no tiene el formato correcto.");
+          }
+        } catch (err) {
+          alert("Error al leer el archivo JSON.");
+        }
+      };
+      reader.readAsText(file);
+      event.target.value = "";
+    }
+
+    function toggleDarkMode(force) {
+      isDarkMode = typeof force === "boolean" ? force : !isDarkMode;
+      try { localStorage.setItem("cdmx_tianguis_dark", isDarkMode ? "1" : "0"); } catch (e) {}
+      const htmlEl = document.documentElement;
+      const icon = document.getElementById("darkModeIcon");
+      const mapContainer = document.getElementById("map");
+
+      if (isDarkMode) {
+        htmlEl.classList.add("dark");
+        icon.setAttribute("data-lucide", "sun");
+        mapContainer.classList.add("dark-tiles");
+      } else {
+        htmlEl.classList.remove("dark");
+        icon.setAttribute("data-lucide", "moon");
+        mapContainer.classList.remove("dark-tiles");
+      }
+      lucide.createIcons();
+    }
+
+    function initDarkMode() {
+      let saved = null;
+      try { saved = localStorage.getItem("cdmx_tianguis_dark"); } catch (e) {}
+      const wantDark = saved !== null ? saved === "1" : window.matchMedia("(prefers-color-scheme: dark)").matches;
+      if (wantDark) toggleDarkMode(true);
+    }
+
+    function initMap() {
+      map = L.map("map", { center: [19.4326, -99.1332], zoom: 13, zoomControl: false });
+
+      L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}", {
+        maxZoom: 19,
+        attribution: 'Tiles &copy; Esri'
+      }).addTo(map);
+
+      polylinesLayer = L.layerGroup().addTo(map);
+      markersLayer = L.layerGroup().addTo(map);
+      parkingsLayer = L.layerGroup().addTo(map);
+      transitLayer = L.layerGroup().addTo(map);
+      gemsLayer = L.layerGroup().addTo(map);
+      segmentHandlesLayer = L.layerGroup().addTo(map);
+      routeLayer = L.layerGroup().addTo(map);
+
+      map.on("click", (e) => {
+        if (isPickingCoords) {
+          const lat = parseFloat(e.latlng.lat.toFixed(5));
+          const lng = parseFloat(e.latlng.lng.toFixed(5));
+          document.getElementById("formLat").value = lat;
+          document.getElementById("formLng").value = lng;
+          if (tempPickMarker) map.removeLayer(tempPickMarker);
+          tempPickMarker = L.marker([lat, lng], {
+            icon: L.divIcon({ className: 'tianguis-icon', html: `<div class="w-7 h-7 bg-blue-600 rounded-full border-2 border-white shadow-xl flex items-center justify-center text-white"><i data-lucide="check" class="w-4 h-4"></i></div>`, iconSize: [28, 28] })
+          }).addTo(map);
+          lucide.createIcons();
+          cancelPickingCoords();
+          openAdminModal(true);
+        } else if (isDrawingSegment) {
+          const lat = parseFloat(e.latlng.lat.toFixed(5));
+          const lng = parseFloat(e.latlng.lng.toFixed(5));
+          activeDrawingCoords.push([lat, lng]);
+          const pMarker = L.circleMarker([lat, lng], { radius: 5, color: '#fff', weight: 2, fillColor: '#2563eb', fillOpacity: 1 }).addTo(map);
+          tempDrawingMarkers.push(pMarker);
+          if (tempDrawingPolyline) map.removeLayer(tempDrawingPolyline);
+          tempDrawingPolyline = L.polyline(activeDrawingCoords, { color: '#2563eb', weight: 6, opacity: 0.9, dashArray: '5, 5' }).addTo(map);
+          document.getElementById("drawingBannerText").textContent = `Puntos marcados: ${activeDrawingCoords.length}`;
+        }
+      });
+    }
+
+    function undoLastDrawingPoint() {
+      if (activeDrawingCoords.length === 0) return;
+      activeDrawingCoords.pop();
+      const lastMarker = tempDrawingMarkers.pop();
+      if (lastMarker) map.removeLayer(lastMarker);
+      if (tempDrawingPolyline) map.removeLayer(tempDrawingPolyline);
+      if (activeDrawingCoords.length > 0) {
+        tempDrawingPolyline = L.polyline(activeDrawingCoords, { color: '#2563eb', weight: 6, opacity: 0.9, dashArray: '5, 5' }).addTo(map);
+      }
+      document.getElementById("drawingBannerText").textContent = `Puntos marcados: ${activeDrawingCoords.length}`;
+    }
+
+    function getDayColor(days) {
+      if (!days || days.length === 0) return '#291249';
+      const mapDays = { 'Lun':'#2563eb', 'Mar':'#9333ea', 'Mié':'#d97706', 'Jue':'#16a34a', 'Vie':'#db2777', 'Sáb':'#dc2626', 'Dom':'#291249' };
+      return mapDays[days[0]] || '#291249';
+    }
+
+    function formatCategoryWithEmoji(cat) {
+      if (!cat) return '🛍️ Mixto';
+      const l = cat.toLowerCase();
+      if (l.includes('ropa') || l.includes('paca')) return '👗 ' + cat;
+      if (l.includes('cháchar') || l.includes('vintage')) return '🏺 ' + cat;
+      if (l.includes('comida') || l.includes('garnach')) return '🌮 ' + cat;
+      if (l.includes('videojuego') || l.includes('juguete')) return '🎮 ' + cat;
+      if (l.includes('zapato') || l.includes('tenis')) return '👟 ' + cat;
+      if (l.includes('joyería') || l.includes('accesorio')) return '💍 ' + cat;
+      if (l.includes('verdura') || l.includes('canasta')) return '🥑 ' + cat;
+      if (l.includes('electrónic') || l.includes('aparato')) return '🔌 ' + cat;
+      if (l.includes('artesanía') || l.includes('arte')) return '🎨 ' + cat;
+      if (l.includes('estacionamiento') || l.includes('libre')) return '🅿️ ' + cat;
+      if (l.includes('metrobús') || l.includes('metrobus')) return '🚌 ' + cat;
+      if (l.includes('metro')) return '🚇 ' + cat;
+      return '🛍️ ' + cat;
+    }
+
+    function renderAllOnMap() {
+      markersLayer.clearLayers();
+      polylinesLayer.clearLayers();
+      parkingsLayer.clearLayers();
+      transitLayer.clearLayers();
+      gemsLayer.clearLayers();
+      if (segmentHandlesLayer) segmentHandlesLayer.clearLayers();
+
+      const filtered = getFilteredTianguis();
+
+      filtered.forEach((tianguis) => {
+        const pinColor = getDayColor(tianguis.days);
+        const marker = L.marker([tianguis.lat, tianguis.lng], {
+          icon: L.divIcon({
+            className: "tianguis-icon",
+            html: `<div class="tianguis-pin ${selectedTianguisId === tianguis.id ? 'active' : ''}" style="background: ${pinColor}; box-shadow: 0 4px 12px ${pinColor}66;"><i data-lucide="store" class="w-5 h-5"></i></div>`,
+            iconSize: [38, 38], iconAnchor: [19, 19]
+          })
+        });
+        marker.on("click", () => selectTianguis(tianguis.id));
+        markersLayer.addLayer(marker);
+
+        // Trazado de calles: durante el ajuste se muestran vértices arrastrables.
+        if (tianguis.segments) {
+          tianguis.segments.forEach((seg, segIdx) => {
+            let segmentPolyline = null;
+            if (seg.coords && seg.coords.length > 0) {
+              if (seg.style === 'metro' || seg.style === 'metrobus') {
+                if (showTransit) {
+                  const symbol = seg.style === 'metro' ? 'M' : 'MB';
+                  const pinClass = seg.style === 'metro' ? 'metro-pin' : 'metrobus-pin';
+                  const tMarker = L.marker(seg.coords[0], {
+                    icon: L.divIcon({ className: "tianguis-icon", html: `<div class="${pinClass}">${symbol}</div>`, iconSize: [28, 28], iconAnchor: [14, 14] })
+                  });
+                  tMarker.bindPopup(`<div class="p-1"><span class="text-[10px] font-bold uppercase text-red-600">${esc(seg.category)}</span><h4 class="font-bold text-xs">${esc(seg.street)}</h4></div>`);
+                  transitLayer.addLayer(tMarker);
+                }
+              } else if (seg.coords.length >= 2) {
+                segmentPolyline = L.polyline(seg.coords, {
+                  color: seg.color || "#291249",
+                  weight: selectedTianguisId === tianguis.id ? 8 : 5,
+                  opacity: 0.85,
+                  dashArray: seg.style === 'dashed' ? '8, 8' : null,
+                  lineCap: "round",
+                  lineJoin: "round"
+                });
+                segmentPolyline.bindTooltip(`<b>${esc(formatCategoryWithEmoji(seg.category))}</b><br><span style="font-size:11px;">${esc(seg.street)}</span>`, { sticky: true, direction: "top" });
+                segmentPolyline.on("click", () => selectTianguis(tianguis.id));
+                polylinesLayer.addLayer(segmentPolyline);
+              }
+            }
+
+            // Los controles solo aparecen para el tramo que el administrador eligió acomodar.
+            if (isMovingSegment && editingSegmentTianguisId === tianguis.id && activeMovingSegmentIdx === segIdx && seg.coords && seg.coords.length) {
+              seg.coords.forEach((coord, pointIdx) => {
+                const handle = L.marker(coord, {
+                  draggable: true,
+                  autoPan: true,
+                  riseOnHover: true,
+                  zIndexOffset: 1500,
+                  icon: L.divIcon({
+                    className: "segment-vertex-icon",
+                    html: `<div class="segment-vertex-handle" title="Arrastra el punto ${pointIdx + 1}"></div>`,
+                    iconSize: [22, 22],
+                    iconAnchor: [11, 11]
+                  })
+                });
+                handle.bindTooltip(`Punto ${pointIdx + 1} · arrastra para mover`, { direction: "top" });
+                handle.on("drag", (e) => {
+                  if (!segmentPolyline) return;
+                  const p = e.target.getLatLng();
+                  const preview = seg.coords.map((c, i) => i === pointIdx ? [p.lat, p.lng] : c);
+                  segmentPolyline.setLatLngs(preview);
+                });
+                handle.on("dragend", (e) => {
+                  const p = e.target.getLatLng();
+                  seg.coords[pointIdx] = [Number(p.lat.toFixed(6)), Number(p.lng.toFixed(6))];
+                  if (segmentPolyline) segmentPolyline.setLatLngs(seg.coords);
+                  saveDataLocally();
+                  // Re-renderiza también los marcadores de rutas de transporte de un solo punto.
+                  renderAllOnMap();
+                  showToast(`<i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i><span>Punto ${pointIdx + 1} de “${esc(seg.street)}” actualizado</span>`, 2200);
+                });
+                segmentHandlesLayer.addLayer(handle);
+              });
+            }
+          });
+        }
+
+        // Joyas gastronómicas / puestos icónicos en mapa
+        const showGemsForThis = (selectedTianguisId === tianguis.id) || (editingSegmentTianguisId === tianguis.id);
+        if (tianguis.gems && showGemsForThis) {
+          tianguis.gems.forEach((gem, gIdx) => {
+            const gMarker = L.marker([gem.lat || tianguis.lat, gem.lng || tianguis.lng], {
+              draggable: true,
+              icon: L.divIcon({
+                className: "tianguis-icon",
+                html: `<div class="gem-pin cursor-grab active:cursor-grabbing" title="${esc(gem.name)} (Arrastra para mover)">⭐</div>`,
+                iconSize: [32, 32], iconAnchor: [16, 16]
+              })
+            });
+
+            const updatePopup = () => {
+              gMarker.bindPopup(`
+                <div class="p-1 min-w-[150px]">
+                  <span class="text-[10px] font-bold text-amber-600 uppercase flex items-center gap-1">⭐ Joya Imperdible</span>
+                  <h4 class="font-bold text-xs text-slate-900 dark:text-slate-100">${esc(gem.name)}</h4>
+                  <p class="text-[11px] text-slate-600 dark:text-slate-400 mb-1.5">${esc(gem.note)}</p>
+                  <div class="text-[9px] text-slate-400 flex items-center gap-1 bg-amber-50 dark:bg-slate-800 p-1 rounded border border-amber-200 dark:border-slate-700">
+                    <span>✋ Arrastra este pin para acomodar su lugar exacto</span>
+                  </div>
+                </div>
+              `);
+            };
+            updatePopup();
+
+            gMarker.on('dragend', function(e) {
+              const newPos = e.target.getLatLng();
+              gem.lat = parseFloat(newPos.lat.toFixed(5));
+              gem.lng = parseFloat(newPos.lng.toFixed(5));
+              saveDataLocally();
+              updatePopup();
+              gMarker.openPopup();
+              
+              // Mostrar aviso sutil de guardado
+              showToast(`<i data-lucide="check-circle" class="w-4 h-4 text-emerald-400"></i> <span>Ubicación de "${esc(gem.name)}" actualizada</span>`, 2500);
+            });
+
+            gemsLayer.addLayer(gMarker);
+          });
+        }
+
+        // Parkings
+        if (showParkings && tianguis.parkings) {
+          tianguis.parkings.forEach((pk) => {
+            const pMarker = L.marker([pk.lat, pk.lng], {
+              icon: L.divIcon({ className: "tianguis-icon", html: `<div class="parking-pin">P</div>`, iconSize: [30, 30], iconAnchor: [15, 15] })
+            });
+            pMarker.bindPopup(`<div class="p-1"><span class="text-[10px] font-bold text-blue-700 uppercase">Estacionamiento</span><h4 class="font-bold text-xs">${esc(pk.name)}</h4><p class="text-[11px] text-slate-600">Tarifa: ${esc(pk.price)}</p></div>`);
+            parkingsLayer.addLayer(pMarker);
+          });
+        }
+      });
+      lucide.createIcons();
+    }
+
+    function getFilteredTianguis() {
+      const searchVal = (document.getElementById("searchInput")?.value || "").toLowerCase().trim();
+      const todayDay = getCdmxNow().day;
+      const low = (v) => String(v || "").toLowerCase();
+
+      const result = allTianguis.filter((t) => {
+        // No ocultar el tianguis que se está editando aunque haya filtros activos.
+        if (isMovingSegment && t.id === editingSegmentTianguisId) return true;
+        if (showOnlyFavorites && !userFavorites.includes(t.id)) return false;
+
+        const matchText = 
+          low(t.name).includes(searchVal) ||
+          low(t.alcaldia).includes(searchVal) ||
+          low(t.colonia).includes(searchVal) ||
+          (t.gems && t.gems.some(g => low(g.name).includes(searchVal) || low(g.note).includes(searchVal))) ||
+          (t.segments && t.segments.some(s => low(s.street).includes(searchVal) || low(s.category).includes(searchVal)));
+
+        if (!matchText) return false;
+
+        if (selectedDayFilter === "HOY" && !t.days.includes(todayDay)) return false;
+        if (selectedDayFilter === "OPEN_NOW") {
+          const live = getLiveStatus(t);
+          if (live.status !== "open" && live.status !== "closing_soon") return false;
+        }
+        if (selectedDayFilter !== "ALL" && selectedDayFilter !== "HOY" && selectedDayFilter !== "OPEN_NOW" && !t.days.includes(selectedDayFilter)) return false;
+
+        if (selectedCategoryFilter !== "ALL") {
+          const hasCat = t.segments && t.segments.some(s => low(s.category).includes(selectedCategoryFilter));
+          if (!hasCat) return false;
+        }
+
+        return true;
+      });
+      // Si ya tenemos tu ubicación, la lista sale de más cerca a más lejos (sin reordenar los datos guardados)
+      if (userCoords) result.sort((a, b) => parseFloat(a.distanceKm || 999) - parseFloat(b.distanceKm || 999));
+      return result;
+    }
+
+    function setFilterDay(day) {
+      selectedDayFilter = day;
+      document.querySelectorAll(".day-filter-btn").forEach(btn => {
+        btn.classList.remove("bg-slate-900", "dark:bg-slate-100", "text-white", "dark:text-slate-900");
+        btn.classList.add("bg-white", "dark:bg-slate-800", "text-slate-700", "dark:text-slate-200");
+      });
+      const activeBtn = document.getElementById(`day-${day}`);
+      if (activeBtn) {
+        activeBtn.classList.remove("bg-white", "dark:bg-slate-800", "text-slate-700", "dark:text-slate-200");
+        activeBtn.classList.add("bg-slate-900", "dark:bg-slate-100", "text-white", "dark:text-slate-900");
+      }
+      renderAllOnMap();
+      renderListView();
+    }
+
+    function setCategoryFilter(cat) {
+      if (selectedCategoryFilter === cat && cat !== 'ALL') {
+        cat = 'ALL';
+      }
+      selectedCategoryFilter = cat;
+
+      document.querySelectorAll(".legend-cat-btn").forEach(b => {
+        b.classList.remove("bg-[#291249]", "text-white", "font-bold", "shadow-sm");
+        b.classList.add("text-slate-700", "dark:text-slate-300");
+      });
+      document.querySelectorAll("[id^='legend-check-']").forEach(ch => {
+        ch.classList.add("hidden");
+      });
+
+      const keyMap = { 
+        'ALL':'ALL', 'ropa':'ropa', 'cháchar':'chachar', 'comida':'comida', 
+        'videojuego':'videojuegos', 'zapato':'zapatos', 'joyería':'joyeria', 
+        'verdura':'verduras', 'electrónic':'electronica', 'artesanía':'artesanias' 
+      };
+      const labelsMap = {
+        'ALL': 'Giros / Calles',
+        'ropa': '👗 Ropa y paca',
+        'cháchar': '🏺 Chácharas',
+        'comida': '🌮 Comida',
+        'videojuego': '🎮 Videojuegos',
+        'zapato': '👟 Zapatos',
+        'joyería': '💍 Joyería',
+        'verdura': '🥑 Verduras',
+        'electrónic': '🔌 Electrónica',
+        'artesanía': '🎨 Artesanías'
+      };
+
+      const mappedKey = keyMap[cat] || 'ALL';
+      const activeBtn = document.getElementById(`legend-btn-${mappedKey}`);
+      const activeCheck = document.getElementById(`legend-check-${mappedKey}`);
+
+      if (activeBtn) {
+        activeBtn.classList.remove("text-slate-700", "dark:text-slate-300");
+        activeBtn.classList.add("bg-[#291249]", "text-white", "font-bold", "shadow-sm");
+      }
+      if (activeCheck) {
+        activeCheck.classList.remove("hidden");
+      }
+
+      // Actualizar botón de la cabecera
+      const headerText = document.getElementById("headerGirosText");
+      const headerBtn = document.getElementById("headerGirosBtn");
+      if (headerText && headerBtn) {
+        headerText.textContent = labelsMap[cat] || 'Giros / Calles';
+        if (cat !== 'ALL') {
+          headerBtn.classList.add("bg-[#3C196A]", "text-white");
+          headerBtn.classList.remove("bg-white", "text-[#4A2083]", "dark:bg-slate-800");
+        } else {
+          headerBtn.classList.remove("bg-[#3C196A]", "text-white");
+          headerBtn.classList.add("bg-white", "text-[#4A2083]", "dark:bg-slate-800");
+        }
+      }
+
+      renderAllOnMap();
+      renderListView();
+
+      // Cerrar modal automáticamente en celular para ver el mapa de inmediato
+      if (window.innerWidth < 768) {
+        setTimeout(() => toggleLegend(false), 200);
+      }
+    }
+
+    const debouncedRender = debounce(() => { renderAllOnMap(); renderListView(); }, 200);
+    function setupSearchListener() {
+      const input = document.getElementById("searchInput");
+      const clearBtn = document.getElementById("clearSearchBtn");
+      input.addEventListener("input", () => {
+        input.value.length > 0 ? clearBtn.classList.remove("hidden") : clearBtn.classList.add("hidden");
+        debouncedRender();
+      });
+      clearBtn.addEventListener("click", () => {
+        input.value = ""; clearBtn.classList.add("hidden");
+        renderAllOnMap(); renderListView();
+      });
+    }
+
+    function renderListView() {
+      const container = document.getElementById("listView");
+      const detailContainer = document.getElementById("detailView");
+      const countEl = document.getElementById("resultsCount");
+      const countPcEl = document.getElementById("resultsCountPc");
+      
+      detailContainer.classList.add("hidden");
+      container.classList.remove("hidden");
+
+      const items = getFilteredTianguis();
+      const countText = `${items.length} tianguis encontrados`;
+      countEl.textContent = countText;
+      if (countPcEl) countPcEl.textContent = countText;
+
+      if (items.length === 0) {
+        container.innerHTML = `<div class="py-8 text-center text-slate-400 text-xs">No se encontraron tianguis con estos filtros.</div>`;
+        return;
+      }
+
+      container.innerHTML = items.map((t) => {
+        const live = getLiveStatus(t);
+        const isFav = userFavorites.includes(t.id);
+        const mainCategory = (t.segments && t.segments.length) ? t.segments[0].category : "Comercio local";
+        return `
+          <article onclick="selectTianguis('${t.id}')" class="tianguis-list-card p-3.5 bg-white dark:bg-slate-800/80 hover:border-purple-300 dark:hover:border-purple-700 border border-slate-200 dark:border-slate-700 rounded-2xl cursor-pointer transition mb-2.5">
+            <div class="flex items-start gap-3">
+              <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-[#291249] to-[#5B2A91] text-amber-300 flex items-center justify-center shrink-0 shadow-md"><i data-lucide="store" class="w-5 h-5"></i></div>
+              <div class="flex-1 min-w-0">
+                <div class="flex flex-wrap items-center gap-1.5 mb-1.5">
+                  <span class="text-[9px] font-extrabold uppercase tracking-wider text-[#4A2083] dark:text-purple-200 bg-purple-50 dark:bg-purple-950/70 px-2 py-1 rounded-lg">${esc(t.alcaldia)}</span>
+                  ${t.distanceKm ? `<span class="text-[9px] font-extrabold text-blue-700 dark:text-blue-300 bg-blue-50 dark:bg-blue-950/70 px-2 py-1 rounded-lg"><i data-lucide="map-pin" class="inline w-3 h-3"></i> ${t.distanceKm} km</span>` : ""}
+                </div>
+                <h4 class="font-extrabold text-slate-900 dark:text-white text-[14px] leading-snug">${esc(t.name)}</h4>
+                <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-1 truncate"><i data-lucide="map-pin" class="inline w-3 h-3 mr-0.5"></i>${esc(t.colonia || t.alcaldia)} · ${esc(mainCategory)}</p>
+                <div class="flex flex-wrap items-center gap-1.5 mt-2">
+                  <span class="text-[9px] font-bold px-2 py-1 rounded-lg flex items-center gap-1 ${live.color}"><span class="w-1.5 h-1.5 rounded-full ${live.dot}"></span>${live.text}</span>
+                  <span class="text-[9px] font-semibold px-2 py-1 rounded-lg bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300"><i data-lucide="clock" class="inline w-3 h-3"></i> ${esc(t.openHour || '09:00')}–${esc(t.closeHour || '18:00')}</span>
+                </div>
+                <div class="flex flex-wrap items-center gap-2 mt-2 text-[10px] text-slate-500 dark:text-slate-400">
+                  <span><i data-lucide="calendar-days" class="inline w-3 h-3"></i> ${(t.days || []).map(esc).join(" · ")}</span>
+                  ${t.hasToilets ? '<span>🚻 Baños</span>' : ''}
+                  ${t.hasSecurity ? '<span>👮 Vigilancia</span>' : ''}
+                  ${(t.gems && t.gems.length > 0) ? `<span class="text-amber-600 dark:text-amber-300 font-bold">⭐ ${t.gems.length} joyas</span>` : ''}
+                </div>
+              </div>
+              <button type="button" onclick="toggleFavorite('${t.id}', event)" aria-label="${isFav ? 'Quitar de favoritos' : 'Agregar a favoritos'}" class="w-9 h-9 rounded-xl flex items-center justify-center hover:bg-rose-50 dark:hover:bg-rose-950/40 text-slate-300 hover:text-rose-500 transition shrink-0">
+                <i data-lucide="heart" class="w-5 h-5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
+              </button>
+            </div>
+            <div class="flex items-center justify-end gap-1 mt-2 pt-2 border-t border-slate-100 dark:border-slate-700 text-[10px] font-bold text-[#4A2083] dark:text-purple-300">Ver detalles <i data-lucide="arrow-up-right" class="w-3 h-3"></i></div>
+          </article>
+        `;
+      }).join('');
+      lucide.createIcons();
+    }
+
+    function selectTianguis(id) {
+      selectedTianguisId = id;
+      try { history.replaceState(null, "", "#t=" + id); } catch (e) {}
+      const t = allTianguis.find(item => item.id === id);
+      if (!t) return;
+
+      map.flyTo([t.lat, t.lng], 16, { animate: true });
+      renderAllOnMap();
+
+      document.getElementById("listView").classList.add("hidden");
+      const detail = document.getElementById("detailView");
+      detail.classList.remove("hidden");
+
+      const live = getLiveStatus(t);
+      const isFav = userFavorites.includes(t.id);
+
+      detail.innerHTML = `
+        <div class="flex items-center justify-between border-b border-slate-200 dark:border-slate-800 pb-2">
+          <button onclick="backToList()" class="flex items-center gap-1 text-xs font-bold text-[#291249] dark:text-purple-300 bg-purple-50 dark:bg-slate-800 px-2.5 py-1 rounded-xl">
+            <i data-lucide="arrow-left" class="w-3.5 h-3.5"></i> Volver
+          </button>
+          <div class="flex items-center gap-2">
+            <span class="text-[11px] font-bold uppercase text-slate-500">${esc(t.alcaldia)}</span>
+            <button onclick="toggleFavorite('${t.id}')" class="p-1 rounded-lg hover:bg-rose-50 text-slate-300 hover:text-rose-500 transition">
+              <i data-lucide="heart" class="w-5 h-5 ${isFav ? 'fill-rose-500 text-rose-500' : ''}"></i>
+            </button>
+          </div>
+        </div>
+
+        <div class="relative overflow-hidden rounded-3xl p-4 bg-gradient-to-br from-[#291249] via-[#3C196A] to-[#5B2A91] text-white shadow-lg">
+          <div class="absolute -right-5 -top-7 opacity-10"><i data-lucide="store" class="w-28 h-28"></i></div>
+          <div class="relative z-10 flex items-center gap-2 mb-2">
+            <span class="text-[10px] font-extrabold px-2.5 py-1 rounded-full flex items-center gap-1.5 bg-white/15 border border-white/15"><span class="w-2 h-2 rounded-full ${live.dot}"></span>${live.text}</span>
+            ${t.distanceKm ? `<span class="text-[10px] font-bold px-2.5 py-1 rounded-full bg-white/15 border border-white/15">A ${t.distanceKm} km</span>` : ''}
+          </div>
+          <h3 class="relative z-10 text-lg font-extrabold leading-snug">${esc(t.name)}</h3>
+          <p class="relative z-10 text-xs text-purple-100 mt-1"><i data-lucide="map-pin" class="inline w-3.5 h-3.5 mr-1"></i>${esc(t.colonia || t.alcaldia)} · ${esc(t.alcaldia)}</p>
+          <div class="relative z-10 flex flex-wrap gap-1.5 mt-3">
+            ${(t.days || []).map(d => `<span class="text-[9px] font-bold bg-white/15 border border-white/10 px-2 py-1 rounded-lg">${esc(d)}</span>`).join('')}
+          </div>
+        </div>
+
+        <!-- Horarios y días -->
+        <div class="p-3 bg-slate-50 dark:bg-slate-800 rounded-2xl border border-slate-200 dark:border-slate-700 text-xs space-y-1">
+          <div><b>Días de operación:</b> ${esc((t.days || []).join(', '))}</div>
+          <div><b>Horario de atención:</b> ${esc(t.openHour || '09:00')} a ${esc(t.closeHour || '18:00')}</div>
+        </div>
+
+        <!-- Puntos Clave de Sanidad y Servicios -->
+        <div class="p-3 bg-purple-50/70 dark:bg-slate-800/80 rounded-2xl border border-purple-200 dark:border-slate-700 text-xs space-y-1.5">
+          <span class="font-bold text-[#1E0938] dark:text-amber-300 uppercase text-[10px] tracking-wider">Servicios Básicos y Sanidad</span>
+          <div class="flex items-start gap-2 text-slate-700 dark:text-slate-300">
+            <span class="text-base">🚻</span>
+            <div>
+              <b class="text-slate-900 dark:text-slate-100">${t.hasToilets ? 'Baños disponibles' : 'Sin baños reportados'}</b>
+              <div class="text-[11px] text-slate-500">${esc(t.toiletNote || 'En negocios locales contiguos')}</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-2 text-slate-700 dark:text-slate-300 pt-1 border-t border-purple-100 dark:border-slate-700">
+            <span class="text-base">👮</span>
+            <div>
+              <b class="text-slate-900 dark:text-slate-100">${t.hasSecurity ? 'Zona con vigilancia' : 'Sin módulo fijo'}</b>
+              <div class="text-[11px] text-slate-500">${esc(t.securityNote || 'Vigilancia de sector')}</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Joyas Imperdibles / Puestos Icónicos -->
+        ${(t.gems && t.gems.length > 0) ? `
+          <div class="space-y-1.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-amber-700 flex items-center gap-1">
+              ⭐ Puestos Icónicos y Recomendaciones ("Las Joyas")
+            </span>
+            <div class="space-y-1.5">
+              ${t.gems.map(g => `
+                <div class="p-2.5 rounded-xl bg-amber-50/70 dark:bg-slate-800 border border-amber-200 dark:border-slate-700 text-xs">
+                  <div class="font-bold text-amber-900 dark:text-amber-300">${esc(g.name)}</div>
+                  <div class="text-[11px] text-slate-600 dark:text-slate-400">${esc(g.note)}</div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        ${t.description ? `<p class="text-xs text-slate-600 dark:text-slate-300 leading-relaxed">${esc(t.description)}</p>` : ''}
+
+        ${t.segments && t.segments.length > 0 ? `
+          <div class="space-y-1.5">
+            <span class="text-[11px] font-bold uppercase tracking-wider text-slate-500">Distribución de Calles y Giros</span>
+            <div class="space-y-1.5">
+              ${t.segments.map(s => `
+                <div class="flex items-center gap-2 p-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs">
+                  <span class="w-3.5 h-3.5 rounded-full shrink-0 shadow-sm" style="background:${esc(s.color)}"></span>
+                  <div class="flex-1 min-w-0">
+                    <div class="font-bold text-[11px]">${esc(formatCategoryWithEmoji(s.category))}</div>
+                    <div class="text-[10px] text-slate-500 truncate">${esc(s.street)}</div>
+                  </div>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+        ` : ''}
+
+        <div class="grid grid-cols-3 gap-2 pt-2">
+          <button onclick="calculateAndDrawRoute(${t.lat}, ${t.lng})" class="bg-[#291249] hover:bg-[#210D3D] text-white font-bold py-3 px-2 rounded-2xl text-[11px] flex items-center justify-center gap-1.5 shadow-md active:scale-[.98]">
+            <i data-lucide="route" class="w-3.5 h-3.5"></i> Trazar ruta
+          </button>
+          <button onclick="openInGoogleMaps(${t.lat}, ${t.lng})" class="bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-bold py-3 px-2 rounded-2xl text-[11px] border dark:border-slate-700 flex items-center justify-center gap-1.5 active:scale-[.98]">
+            <i data-lucide="map" class="w-3.5 h-3.5"></i> Maps
+          </button>
+          <button onclick="shareTianguis('${t.id}')" class="bg-slate-100 dark:bg-slate-800 text-slate-800 dark:text-slate-200 font-bold py-3 px-2 rounded-2xl text-[11px] border dark:border-slate-700 flex items-center justify-center gap-1.5 active:scale-[.98]">
+            <i data-lucide="share-2" class="w-3.5 h-3.5"></i> Compartir
+          </button>
+        </div>
+      `;
+      expandSheet();
+      lucide.createIcons();
+    }
+
+    function backToList() {
+      selectedTianguisId = null;
+      try { history.replaceState(null, "", location.pathname + location.search); } catch (e) {}
+      document.getElementById("detailView").classList.add("hidden");
+      document.getElementById("listView").classList.remove("hidden");
+      renderAllOnMap();
+    }
+
+    let isSheetExpanded = false;
+    function toggleSheet() {
+      if (window.innerWidth >= 768) return;
+      const sheet = document.getElementById("bottomSheet");
+      const hint = document.getElementById("sheetExpandHint");
+      if (isSheetExpanded) {
+        sheet.style.height = "115px"; isSheetExpanded = false;
+        hint.innerHTML = `Ver lista <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>`;
+      } else {
+        sheet.style.height = "70vh"; isSheetExpanded = true;
+        hint.innerHTML = `Ocultar <i data-lucide="chevron-down" class="w-3.5 h-3.5"></i>`;
+      }
+      lucide.createIcons();
+    }
+    function expandSheet() {
+      if (window.innerWidth >= 768) return;
+      document.getElementById("bottomSheet").style.height = "70vh";
+      isSheetExpanded = true;
+    }
+    function collapseSheet() {
+      if (window.innerWidth >= 768) return;
+      document.getElementById("bottomSheet").style.height = "115px";
+      isSheetExpanded = false;
+      const hint = document.getElementById("sheetExpandHint");
+      if (hint) hint.innerHTML = `Ver lista <i data-lucide="chevron-up" class="w-3.5 h-3.5"></i>`;
+      lucide.createIcons();
+    }
+
+    function toggleParkingLayer() {
+      showParkings = !showParkings;
+      const btn = document.getElementById("toggleParkingBtn");
+      showParkings ? btn.classList.add("border-blue-500", "bg-blue-50/80") : btn.classList.remove("border-blue-500", "bg-blue-50/80");
+      renderAllOnMap();
+    }
+
+    function toggleTransitLayer() {
+      showTransit = !showTransit;
+      const btn = document.getElementById("toggleTransitBtn");
+      showTransit ? btn.classList.add("border-red-500", "bg-red-50/80") : btn.classList.remove("border-red-500", "bg-red-50/80");
+      renderAllOnMap();
+    }
+
+    function toggleLegend(show) {
+      const p = document.getElementById("legendPanel");
+      if (typeof show === 'boolean') {
+        show ? p.classList.remove("hidden") : p.classList.add("hidden");
+      } else {
+        p.classList.toggle("hidden");
+      }
+      lucide.createIcons();
+    }
+
+    function resetCdmxView() { map.flyTo([19.4326, -99.1332], 13); }
+
+    function calculateHaversineDistance(lat1, lon1, lat2, lon2) {
+      const R = 6371; // Radio de la Tierra en km
+      const dLat = (lat2 - lat1) * Math.PI / 180;
+      const dLon = (lon2 - lon1) * Math.PI / 180;
+      const a = 
+        Math.sin(dLat/2) * Math.sin(dLat/2) +
+        Math.cos(lat1 * Math.PI / 180) * Math.cos(lat2 * Math.PI / 180) * 
+        Math.sin(dLon/2) * Math.sin(dLon/2);
+      const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1-a));
+      return (R * c).toFixed(1);
+    }
+
+    let pendingRoute = null;
+    let geoRequestInProgress = false;
+
+    function stopGeoLoading() {
+      geoRequestInProgress = false;
+      const btn = document.getElementById("geoBtn");
+      if (btn) btn.classList.remove("animate-spin");
+    }
+
+    function getLocationErrorMessage(error) {
+      // Los códigos siguen la especificación de Geolocation: 1=denegado, 2=no disponible, 3=tiempo agotado.
+      if (!error) return "No pudimos determinar tu ubicación.";
+      if (error.code === 1) {
+        return "El permiso de ubicación está bloqueado. En Android abre Chrome → ⋮ → Configuración → Configuración de sitios → Ubicación, permite el acceso a De Tianguis y vuelve a cargar la página. También verifica que la ubicación del teléfono esté activada.";
+      }
+      if (error.code === 2) {
+        return "El teléfono no pudo determinar tu ubicación. Activa Ubicación/GPS, comprueba que tengas señal y vuelve a intentarlo.";
+      }
+      if (error.code === 3) {
+        return "La ubicación tardó demasiado. Activa el GPS y vuelve a intentarlo en un lugar con mejor señal.";
+      }
+      return "No fue posible acceder al GPS. Revisa los permisos de ubicación del navegador y del teléfono.";
+    }
+
+    function reportLocationFailure(message) {
+      stopGeoLoading();
+      const destination = pendingRoute;
+      pendingRoute = null;
+      if (destination) {
+        const [lat, lng] = destination;
+        const goToMaps = confirm(`${message}\n\nPuedes continuar la navegación con Google Maps, que usará la ubicación del teléfono si está disponible.\n\n¿Abrir Google Maps?`);
+        if (goToMaps) openInGoogleMaps(lat, lng);
+      } else {
+        alert(message);
+      }
+    }
+
+    function getUserLocation() {
+      if (geoRequestInProgress) return;
+
+      // Los navegadores solo exponen Geolocation en contextos seguros. Un HTML abierto
+      // directamente puede no tener permiso; la versión publicada debe servirse por HTTPS.
+      if (window.isSecureContext === false) {
+        const message = location.protocol === "file:"
+          ? "Abriste De Tianguis como un archivo HTML del teléfono. En ese modo el navegador puede bloquear el GPS. Para usar Trazar ruta, abre la versión publicada en una dirección HTTPS o instala la app Android."
+          : "El GPS está bloqueado porque esta página no se está ejecutando en un contexto seguro. Abre De Tianguis mediante una dirección HTTPS.";
+        reportLocationFailure(message);
+        return;
+      }
+
+      if (!navigator.geolocation) {
+        reportLocationFailure("Este navegador no ofrece geolocalización. Abre De Tianguis en Chrome actualizado o usa Google Maps para navegar.");
+        return;
+      }
+
+      geoRequestInProgress = true;
+      const btn = document.getElementById("geoBtn");
+      if (btn) btn.classList.add("animate-spin");
+
+      const onSuccess = (pos) => {
+        stopGeoLoading();
+        userCoords = [pos.coords.latitude, pos.coords.longitude];
+
+        // Marcador de ubicación actual (se reutiliza, no se duplica).
+        if (window._userMarker && map.hasLayer(window._userMarker)) map.removeLayer(window._userMarker);
+        window._userMarker = L.circleMarker(userCoords, {
+          radius: 9,
+          fillColor: "#0284c7",
+          color: "#ffffff",
+          weight: 3,
+          opacity: 1,
+          fillOpacity: 0.95
+        }).addTo(map).bindPopup("<b>📍 Estás aquí</b>").openPopup();
+
+        map.flyTo(userCoords, 14);
+
+        // Calcular distancia a todos los tianguis desde la ubicación obtenida.
+        allTianguis.forEach((t) => {
+          t.distanceKm = calculateHaversineDistance(userCoords[0], userCoords[1], t.lat, t.lng);
+        });
+
+        renderAllOnMap();
+        renderListView();
+        if (pendingRoute) {
+          const [la, ln] = pendingRoute;
+          pendingRoute = null;
+          calculateAndDrawRoute(la, ln);
+        } else {
+          showToast("📍 Ubicación encontrada.", 2500);
+        }
+      };
+
+      const onError = (error) => {
+        // Si expiró la solicitud GPS precisa, intenta una segunda vez con ubicación
+        // aproximada por redes/Wi-Fi, que suele responder más rápido en interiores.
+        if (error && error.code === 3 && !onError.retriedApproximate) {
+          onError.retriedApproximate = true;
+          navigator.geolocation.getCurrentPosition(onSuccess, onError, {
+            enableHighAccuracy: false,
+            timeout: 30000,
+            maximumAge: 60000
+          });
+          return;
+        }
+        reportLocationFailure(getLocationErrorMessage(error));
+      };
+
+      // Primer intento: posición precisa. Se amplía el límite de 9 a 20 segundos.
+      navigator.geolocation.getCurrentPosition(onSuccess, onError, {
+        enableHighAccuracy: true,
+        timeout: 20000,
+        maximumAge: 15000
+      });
+    }
+
+    function openInGoogleMaps(lat, lng) {
+      const destination = encodeURIComponent(`${lat},${lng}`);
+      const url = `https://www.google.com/maps/dir/?api=1&destination=${destination}&travelmode=driving`;
+      // location.href funciona también cuando el respaldo se activa después de una
+      // respuesta GPS o de red asíncrona, donde window.open puede ser bloqueado.
+      window.location.href = url;
+    }
+
+    async function calculateAndDrawRoute(destLat, destLng) {
+      if (!Number.isFinite(Number(destLat)) || !Number.isFinite(Number(destLng))) {
+        alert("Las coordenadas del tianguis no son válidas.");
+        return;
+      }
+      if (!userCoords) {
+        pendingRoute = [Number(destLat), Number(destLng)];
+        showToast("📍 Solicitando permiso para obtener tu ubicación…", 5000);
+        getUserLocation();
+        return;
+      }
+
+      routeLayer.clearLayers();
+      const url = `https://router.project-osrm.org/route/v1/driving/${userCoords[1]},${userCoords[0]};${destLng},${destLat}?overview=full&geometries=geojson`;
+      try {
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 15000);
+        const res = await fetch(url, { signal: controller.signal });
+        clearTimeout(timeoutId);
+        if (!res.ok) throw new Error(`Servicio de rutas respondió ${res.status}`);
+        const data = await res.json();
+        if (data.code === "Ok" && data.routes && data.routes.length > 0) {
+          const coords = data.routes[0].geometry.coordinates.map(c => [c[1], c[0]]);
+          const poly = L.polyline(coords, { color: "#db2777", weight: 6 }).addTo(routeLayer);
+          map.fitBounds(poly.getBounds(), { padding: [50, 50] });
+          document.getElementById("clearRouteBtn").classList.remove("hidden");
+          const r = data.routes[0];
+          showToast(`🚗 ${(r.distance / 1000).toFixed(1)} km · ~${Math.round(r.duration / 60)} min en auto (sin tráfico)`, 5000);
+        } else {
+          showToast("No se pudo calcular la ruta dentro del mapa. Abriendo Google Maps…", 3500);
+          openInGoogleMaps(destLat, destLng);
+        }
+      } catch (err) {
+        console.warn("No se pudo calcular la ruta con OSRM:", err);
+        openInGoogleMaps(destLat, destLng);
+      }
+    }
+
+    function clearActiveRoute() { routeLayer.clearLayers(); document.getElementById("clearRouteBtn").classList.add("hidden"); }
+
+    function openAdminModal(keepForm = false) {
+      document.getElementById("adminModal").classList.remove("hidden");
+      const authorized = isCurrentUserAdmin();
+      document.getElementById("adminPinView").classList.toggle("hidden", authorized);
+      document.getElementById("adminFormView").classList.toggle("hidden", !authorized);
+      if (authorized) updateAdminManageList();
+      lucide.createIcons();
+    }
+    function closeAdminModal() { document.getElementById("adminModal").classList.add("hidden"); }
+
+    function switchAdminTab(tab) {
+      document.getElementById("adminTabCreate").classList.add("hidden");
+      document.getElementById("adminTabManage").classList.add("hidden");
+      document.getElementById("adminTabSegments").classList.add("hidden");
+      document.getElementById("adminTabBackup").classList.add("hidden");
+
+      if (tab === 'create') document.getElementById("adminTabCreate").classList.remove("hidden");
+      else if (tab === 'manage') { document.getElementById("adminTabManage").classList.remove("hidden"); updateAdminManageList(); }
+      else if (tab === 'segments') { document.getElementById("adminTabSegments").classList.remove("hidden"); updateSegmentsEditorView(); }
+      else if (tab === 'backup') { document.getElementById("adminTabBackup").classList.remove("hidden"); }
+      lucide.createIcons();
+    }
+
+    function updateAdminManageList() {
+      document.getElementById("adminTianguisCount").textContent = allTianguis.length;
+      const totalSegments = allTianguis.reduce((sum, t) => sum + (t.segments || []).length, 0);
+      const totalGems = allTianguis.reduce((sum, t) => sum + (t.gems || []).length, 0);
+      const statMarkets = document.getElementById("adminSummaryTianguis");
+      const statSegments = document.getElementById("adminSummarySegments");
+      const statGems = document.getElementById("adminSummaryGems");
+      if (statMarkets) statMarkets.textContent = allTianguis.length;
+      if (statSegments) statSegments.textContent = totalSegments;
+      if (statGems) statGems.textContent = totalGems;
+      document.getElementById("adminTianguisListContainer").innerHTML = allTianguis.map(t => `
+        <div class="flex items-center justify-between p-2.5 bg-slate-50 dark:bg-slate-800 border rounded-xl text-xs">
+          <div><b>${esc(t.name)}</b><br><span class="text-slate-500">${esc(t.alcaldia)} (${(t.segments || []).length} calles · ${(t.gems || []).length} joyas)</span></div>
+          <div class="flex gap-1.5">
+            <button onclick="openSegmentsEditor('${t.id}')" class="bg-purple-50 dark:bg-slate-700 text-[#4A2083] dark:text-amber-300 font-bold px-2 py-1 rounded-lg border">Editar Calles / Joyas</button>
+            <button onclick="deleteTianguis('${t.id}')" class="bg-red-50 text-red-600 font-bold px-2 py-1 rounded-lg border border-red-200">Eliminar</button>
+          </div>
+        </div>
+      `).join('');
+      lucide.createIcons();
+    }
+
+    function deleteTianguis(id) {
+      if (!confirm("¿Eliminar este tianguis por completo?")) return;
+      allTianguis = allTianguis.filter(t => t.id !== id);
+      userFavorites = userFavorites.filter(f => f !== id); saveFavoritesLocally();
+      try {
+        const del = JSON.parse(localStorage.getItem("cdmx_tianguis_deleted") || "[]");
+        if (!del.includes(id)) { del.push(id); localStorage.setItem("cdmx_tianguis_deleted", JSON.stringify(del)); }
+      } catch (e) {}
+      if (selectedTianguisId === id) backToList();
+      saveDataLocally();
+      renderAllOnMap();
+      renderListView();
+      updateAdminManageList();
+    }
+
+    function openSegmentsEditor(id) { editingSegmentTianguisId = id; switchAdminTab('segments'); }
+
+    function updateSegmentsEditorView() {
+      const t = allTianguis.find(i => i.id === editingSegmentTianguisId);
+      if (!t) return;
+      document.getElementById("editingTianguisTitle").textContent = t.name;
+      
+      const segmentsHtml = (t.segments || []).map((s, idx) => `
+        <div class="flex items-center justify-between gap-2 p-2 bg-slate-50 dark:bg-slate-800 border rounded-xl text-xs">
+          <div class="flex items-center gap-2 min-w-0">
+            <span class="w-3.5 h-3.5 rounded-full shadow-sm shrink-0" style="background:${esc(s.color)}"></span>
+            <div class="min-w-0"><b>${esc(formatCategoryWithEmoji(s.category))}</b><br><span class="text-[10px] text-slate-500">${esc(s.street)} · ${(s.coords || []).length} puntos</span></div>
+          </div>
+          <div class="flex items-center gap-2 shrink-0">
+            <button onclick="focusAndMoveSegment('${t.id}', ${idx})" class="text-blue-700 dark:text-blue-300 font-bold text-xs hover:underline">Acomodar</button>
+            <button onclick="deleteSegment('${t.id}', ${idx})" class="text-red-600 font-bold text-xs hover:underline">Borrar</button>
+          </div>
+        </div>
+      `).join('');
+
+      const gemsHtml = (t.gems && t.gems.length > 0) ? `
+        <div class="mt-3 pt-2 border-t border-slate-200 dark:border-slate-700">
+          <span class="text-[11px] font-bold uppercase tracking-wider text-amber-600 block mb-1.5">⭐ Joyas registradas (Arrastrables en mapa):</span>
+          <div class="space-y-1.5">
+            ${t.gems.map((g, gIdx) => `
+              <div class="flex items-center justify-between p-2 bg-amber-50/70 dark:bg-slate-800 border border-amber-200 dark:border-slate-700 rounded-xl text-xs">
+                <div>
+                  <b class="text-amber-900 dark:text-amber-300">${esc(g.name)}</b>
+                  <div class="text-[10px] text-slate-500">${esc(g.note)}</div>
+                </div>
+                <div class="flex items-center gap-2">
+                  <button onclick="focusAndMoveGem('${t.id}', ${gIdx})" class="text-blue-600 font-bold text-xs hover:underline">Acomodar</button>
+                  <button onclick="deleteGem('${t.id}', ${gIdx})" class="text-red-600 font-bold text-xs hover:underline">Borrar</button>
+                </div>
+              </div>
+            `).join('')}
+          </div>
+        </div>
+      ` : '';
+
+      const moveHelpHtml = (t.segments || []).length ? `<div class="mb-2 rounded-xl border border-blue-200 bg-blue-50 dark:bg-slate-800 dark:border-slate-700 p-2 text-[11px] text-blue-900 dark:text-blue-200">🟡 Pulsa <b>Acomodar</b> en una ruta. Después arrastra sus puntos amarillos en el mapa y guarda la posición.</div>` : '';
+      document.getElementById("currentSegmentsListContainer").innerHTML = moveHelpHtml + segmentsHtml + gemsHtml;
+      lucide.createIcons();
+    }
+
+    function deleteGem(tianguisId, idx) {
+      const t = allTianguis.find(i => i.id === tianguisId);
+      if (t && t.gems) {
+        t.gems.splice(idx, 1);
+        saveDataLocally();
+        renderAllOnMap();
+        updateSegmentsEditorView();
+      }
+    }
+
+    function focusAndMoveGem(tianguisId, idx) {
+      const t = allTianguis.find(i => i.id === tianguisId);
+      if (t && t.gems && t.gems[idx]) {
+        const gem = t.gems[idx];
+        closeAdminModal();
+        selectedTianguisId = t.id;
+        renderAllOnMap();
+        map.flyTo([gem.lat, gem.lng], 18, { animate: true });
+
+        showToast(`<span>⭐ Arrastra el pin de <b>${esc(gem.name)}</b> para cambiar su ubicación</span> <button onclick="hideToast()" class="ml-2 bg-teal-950 px-2 py-0.5 rounded text-[11px]">Listo</button>`, 0);
+      }
+    }
+
+    function addGemToActiveTianguis() {
+      const title = document.getElementById("gemFormTitle").value.trim();
+      const note = document.getElementById("gemFormNote").value.trim();
+      if (!title) return alert("Escribe el nombre del puesto o joya.");
+
+      const t = allTianguis.find(i => i.id === editingSegmentTianguisId);
+      if (t) {
+        if (!t.gems) t.gems = [];
+        // Colocar la joya inicialmente cerca del centro o vista del mapa
+        const centerLat = map.getCenter().lat;
+        const centerLng = map.getCenter().lng;
+        // Si la vista está cerca del tianguis, usar el centro del mapa; de lo contrario, usar las coordenadas del tianguis
+        const dist = Math.hypot(centerLat - t.lat, centerLng - t.lng);
+        const gemLat = dist < 0.01 ? parseFloat(centerLat.toFixed(5)) : parseFloat((t.lat + 0.0003).toFixed(5));
+        const gemLng = dist < 0.01 ? parseFloat(centerLng.toFixed(5)) : parseFloat((t.lng + 0.0003).toFixed(5));
+
+        const newGem = { name: title, note: note || "Recomendado", lat: gemLat, lng: gemLng };
+        t.gems.push(newGem);
+        saveDataLocally();
+        
+        document.getElementById("gemFormTitle").value = "";
+        document.getElementById("gemFormNote").value = "";
+        
+        // Cerrar modal de admin y enfocar el mapa para que el usuario pueda acomodar el pin
+        closeAdminModal();
+        selectedTianguisId = t.id;
+        map.flyTo([gemLat, gemLng], 17, { animate: true });
+        renderAllOnMap();
+        updateSegmentsEditorView();
+
+        // Mostrar banner guía
+        showToast(`<span class="text-base">⭐</span> <span><b>${esc(title)}</b> colocado. Arrastra el pin ⭐ con el dedo o mouse para acomodarlo.</span> <button onclick="hideToast()" class="ml-2 bg-teal-950 px-2 py-0.5 rounded text-[11px]">Entendido</button>`, 5000);
+      }
+    }
+
+    function startDrawingNewSegment() {
+      const street = document.getElementById("segFormStreet").value.trim();
+      if (!street) return alert("Escribe el nombre de la calle o punto.");
+      isDrawingSegment = true; activeDrawingCoords = [];
+      closeAdminModal();
+      document.getElementById("drawingSegmentBanner").classList.remove("hidden");
+      document.getElementById("map").classList.add("map-crosshair");
+    }
+
+    function cancelDrawingSegment() {
+      isDrawingSegment = false; activeDrawingCoords = [];
+      if (tempDrawingPolyline) map.removeLayer(tempDrawingPolyline);
+      tempDrawingMarkers.forEach(m => map.removeLayer(m));
+      document.getElementById("drawingSegmentBanner").classList.add("hidden");
+      document.getElementById("map").classList.remove("map-crosshair");
+      openAdminModal(true); switchAdminTab('segments');
+    }
+
+    function finishDrawingSegment() {
+      if (activeDrawingCoords.length < 1) return alert("Haz clic sobre el mapa para registrar la calle.");
+      const street = document.getElementById("segFormStreet").value.trim();
+      const select = document.getElementById("segFormCategory");
+      const category = select.value;
+      const color = select.options[select.selectedIndex].getAttribute("data-color");
+      const style = select.options[select.selectedIndex].getAttribute("data-style");
+
+      const t = allTianguis.find(i => i.id === editingSegmentTianguisId);
+      if (t) {
+        if (!t.segments) t.segments = [];
+        t.segments.push({ street, category, color, style, coords: [...activeDrawingCoords] });
+        saveDataLocally();
+      }
+      isDrawingSegment = false; activeDrawingCoords = [];
+      if (tempDrawingPolyline) map.removeLayer(tempDrawingPolyline);
+      tempDrawingMarkers.forEach(m => map.removeLayer(m));
+      document.getElementById("drawingSegmentBanner").classList.add("hidden");
+      document.getElementById("map").classList.remove("map-crosshair");
+      document.getElementById("segFormStreet").value = "";
+      renderAllOnMap(); openAdminModal(true); switchAdminTab('segments');
+    }
+
+    function focusAndMoveSegment(tianguisId, idx) {
+      const t = allTianguis.find(item => item.id === tianguisId);
+      const seg = t && t.segments ? t.segments[idx] : null;
+      if (!seg || !Array.isArray(seg.coords) || !seg.coords.length) {
+        return alert("Esta ruta no tiene puntos que se puedan mover.");
+      }
+
+      editingSegmentTianguisId = tianguisId;
+      selectedTianguisId = tianguisId;
+      activeMovingSegmentIdx = idx;
+      movingSegmentOriginalCoords = seg.coords.map(c => [Number(c[0]), Number(c[1])]);
+      isMovingSegment = true;
+      closeAdminModal();
+      renderAllOnMap();
+
+      const bounds = L.latLngBounds(seg.coords.map(c => [c[0], c[1]]));
+      if (bounds.isValid() && seg.coords.length > 1) map.fitBounds(bounds, { padding: [75, 75], maxZoom: 19 });
+      else map.setView(seg.coords[0], 18, { animate: true });
+
+      const label = document.getElementById("segmentMoveBannerText");
+      if (label) label.textContent = `Acomodando: ${seg.street} · arrastra los puntos amarillos`;
+      document.getElementById("segmentMoveBanner").classList.remove("hidden");
+      lucide.createIcons();
+      showToast("🟡 Arrastra cada punto amarillo para modificar el recorrido. Los cambios se guardan en este dispositivo.", 5000);
+    }
+
+    function finishMovingSegment() {
+      if (!isMovingSegment) return;
+      saveDataLocally();
+      isMovingSegment = false;
+      activeMovingSegmentIdx = null;
+      movingSegmentOriginalCoords = null;
+      document.getElementById("segmentMoveBanner").classList.add("hidden");
+      renderAllOnMap();
+      openAdminModal(true);
+      switchAdminTab('segments');
+      showToast("✅ Recorrido actualizado correctamente.", 3000);
+    }
+
+    function cancelMovingSegment() {
+      if (!isMovingSegment) return;
+      const t = allTianguis.find(item => item.id === editingSegmentTianguisId);
+      const seg = t && t.segments ? t.segments[activeMovingSegmentIdx] : null;
+      if (seg && movingSegmentOriginalCoords) {
+        seg.coords = movingSegmentOriginalCoords.map(c => [c[0], c[1]]);
+        saveDataLocally();
+      }
+      isMovingSegment = false;
+      activeMovingSegmentIdx = null;
+      movingSegmentOriginalCoords = null;
+      document.getElementById("segmentMoveBanner").classList.add("hidden");
+      renderAllOnMap();
+      openAdminModal(true);
+      switchAdminTab('segments');
+      showToast("Se canceló el ajuste y se restauró la ruta original.", 3000);
+    }
+
+    function deleteSegment(tianguisId, idx) {
+      const t = allTianguis.find(i => i.id === tianguisId);
+      if (t && t.segments) { t.segments.splice(idx, 1); saveDataLocally(); renderAllOnMap(); updateSegmentsEditorView(); }
+    }
+
+    function startPickingCoords() {
+      isPickingCoords = true; closeAdminModal();
+      document.getElementById("pickingCoordsBanner").classList.remove("hidden");
+      document.getElementById("map").classList.add("map-crosshair");
+    }
+    function cancelPickingCoords() {
+      isPickingCoords = false; document.getElementById("pickingCoordsBanner").classList.add("hidden");
+      document.getElementById("map").classList.remove("map-crosshair");
+    }
+
+    function handleCreateTianguis(e) {
+      e.preventDefault();
+      const name = document.getElementById("formName").value;
+      const alcaldia = document.getElementById("formAlcaldia").value;
+      const colonia = document.getElementById("formColonia").value;
+      const openHour = document.getElementById("formOpenHour").value || "09:00";
+      const closeHour = document.getElementById("formCloseHour").value || "18:00";
+      const lat = parseFloat(document.getElementById("formLat").value);
+      const lng = parseFloat(document.getElementById("formLng").value);
+      const days = Array.from(document.querySelectorAll("#formDaysCheckboxes input:checked")).map(c => c.value);
+      const hasToilets = document.getElementById("formHasToilets").checked;
+      const hasSecurity = document.getElementById("formHasSecurity").checked;
+      const hhmm = /^([01]?\d|2[0-3]):[0-5]\d$/;
+      if (!hhmm.test(openHour) || !hhmm.test(closeHour)) return alert("Usa el formato HH:MM en los horarios (ej. 08:30).");
+      if (days.length === 0) return alert("Marca al menos un día de instalación.");
+
+      const newT = {
+        id: "admin-"+Date.now(),
+        name, alcaldia, colonia, days,
+        openHour, closeHour, hours: `${openHour} - ${closeHour}`,
+        lat, lng, hasToilets, hasSecurity,
+        segments: [], gems: [], parkings: []
+      };
+      allTianguis.unshift(newT); saveDataLocally();
+      document.getElementById("newTianguisForm").reset();
+      renderAllOnMap(); renderListView(); selectTianguis(newT.id);
+      openSegmentsEditor(newT.id);
+    }
+
+    function enterUserPreview() {
+      isUserPreviewMode = true; closeAdminModal();
+      document.getElementById("adminHeaderBtn").classList.add("hidden");
+      document.getElementById("userPreviewBanner").classList.remove("hidden");
+    }
+    function exitUserPreview() {
+      isUserPreviewMode = false;
+      document.getElementById("adminHeaderBtn").classList.remove("hidden");
+      document.getElementById("userPreviewBanner").classList.add("hidden");
+      openAdminModal(true);
+    }
+    function shareTianguis(id) {
+      const t = allTianguis.find(x => x.id === id);
+      if (!t) return;
+      const url = location.href.split("#")[0] + "#t=" + t.id;
+      const text = `${esc(t.name)} · ${(t.days || []).join(", ")} · ${t.openHour || "09:00"} a ${t.closeHour || "18:00"}`;
+      if (navigator.share) navigator.share({ title: t.name, text, url }).catch(() => {});
+      else if (navigator.clipboard) navigator.clipboard.writeText(url).then(() => showToast("🔗 Enlace copiado", 2000)).catch(() => prompt("Copia el enlace:", url));
+      else prompt("Copia el enlace:", url);
+    }
+  </script>
+</body>
+</html>
